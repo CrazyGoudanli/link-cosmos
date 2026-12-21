@@ -1,0 +1,4696 @@
+{
+  "meta": {
+    "title": "Link Cosmos · 呆胶布的灵感星图",
+    "total": 327,
+    "excludedSensitiveCount": 1,
+    "categories": [
+      {
+        "name": "成长认知与心理",
+        "count": 49
+      },
+      {
+        "name": "杂项与待补充",
+        "count": 48
+      },
+      {
+        "name": "商业职场与变现",
+        "count": 43
+      },
+      {
+        "name": "AI模型与原理科普",
+        "count": 39
+      },
+      {
+        "name": "内容创作与运营",
+        "count": 36
+      },
+      {
+        "name": "订阅支付与海外账号",
+        "count": 35
+      },
+      {
+        "name": "AI编程与开发工具",
+        "count": 30
+      },
+      {
+        "name": "数码设备与网络",
+        "count": 26
+      },
+      {
+        "name": "AI智能体与应用",
+        "count": 21
+      }
+    ],
+    "platforms": [
+      {
+        "name": "微信视频号",
+        "count": 197
+      },
+      {
+        "name": "X",
+        "count": 112
+      },
+      {
+        "name": "网页",
+        "count": 10
+      },
+      {
+        "name": "B站",
+        "count": 5
+      },
+      {
+        "name": "公众号",
+        "count": 2
+      },
+      {
+        "name": "抖音",
+        "count": 1
+      }
+    ],
+    "generatedAt": "2026-12-22T00:38:00+08:00"
+  },
+  "items": [
+    {
+      "id": "bm-001",
+      "title": "Muse 获取免费家宽的实操反馈",
+      "url": "https://x.com/QQTeng/status/2133677871105536156",
+      "category": "数码设备与网络",
+      "platform": "X",
+      "tags": [
+        "Muse",
+        "网络基础"
+      ],
+      "summary": "晒图反馈用 Muse 实操拿到免费家宽，并引用 Cloudflare 筛落地池的开源方案；仅记录作者说法，未核验。",
+      "status": "已整理",
+      "createdAt": "2026-12-21T15:04:02.680Z"
+    },
+    {
+      "id": "bm-002",
+      "title": "让 Muse 自动开通美国手机号：AgentPhone 实测教程与费用坑",
+      "url": "https://x.com/MarkBaii/status/2134136315713294716",
+      "category": "订阅支付与海外账号",
+      "platform": "X",
+      "tags": [
+        "Muse",
+        "AI Agent",
+        "教程"
+      ],
+      "summary": "实测让 Muse 读 AgentPhone 开源 Skill 自动开通美国手机号，并说明额度、月费和功能限制。",
+      "status": "已整理",
+      "createdAt": "2026-12-21T15:04:02.680Z"
+    },
+    {
+      "id": "bm-003",
+      "title": "如果只剩 1000 美元从零开始，马斯克会怎么做？（视频）",
+      "url": "https://x.com/forsuitsl/status/2133016976532595063",
+      "category": "商业职场与变现",
+      "platform": "X",
+      "tags": [
+        "个人成长",
+        "商业经营"
+      ],
+      "summary": "视频以“只剩 1000 美元从零开始”提问引出马斯克的回答，答案需看视频。",
+      "status": "已整理",
+      "createdAt": "2026-12-21T15:04:02.680Z"
+    },
+    {
+      "id": "bm-004",
+      "title": "国行 iPhone 通过代理模块把 Siri 背后模型换成 GPT 的实测",
+      "url": "https://x.com/bei351009016/status/2133182343628132793",
+      "category": "数码设备与网络",
+      "platform": "X",
+      "tags": [
+        "大模型",
+        "数码硬件"
+      ],
+      "summary": "实测国行 iPhone 通过代理模块让 Siri 接入 GPT，底层功能和生图都能交给它，目前仅支持 API。",
+      "status": "已整理",
+      "createdAt": "2026-12-21T15:04:02.680Z"
+    },
+    {
+      "id": "bm-005",
+      "title": "Peach 把 iOS 搬进浏览器：上百台 iPhone 模拟器同屏并由 AI Agent 操作",
+      "url": "https://x.com/Eason__08/status/2133106080561660175",
+      "category": "数码设备与网络",
+      "platform": "X",
+      "tags": [
+        "AI Agent",
+        "软件工具"
+      ],
+      "summary": "视频介绍 Peach 在浏览器里同屏运行上百个 iOS 模拟器，真实 App 在网页运行并可由 AI Agent 操作。",
+      "status": "已整理",
+      "createdAt": "2026-12-21T15:04:02.680Z"
+    },
+    {
+      "id": "bm-006",
+      "title": "用招行万事达借记卡订阅 Claude/ChatGPT 的两种方法（视频）",
+      "url": "https://x.com/wei_xiao65473/status/2128412631992274956",
+      "category": "订阅支付与海外账号",
+      "platform": "X",
+      "tags": [
+        "Claude",
+        "教程",
+        "经济理财"
+      ],
+      "summary": "视频介绍招行万事达借记卡及两种用它订阅 Claude/ChatGPT 的方法，具体步骤在视频中。",
+      "status": "已整理",
+      "createdAt": "2026-12-21T15:04:02.680Z"
+    },
+    {
+      "id": "bm-007",
+      "title": "正式开源！国行 Mac 限制功能一键全开：Siri AI 接入 ChatGPT 保姆级教程",
+      "url": "https://x.com/xiaoyuboi/status/2133488639237869852",
+      "category": "数码设备与网络",
+      "platform": "X",
+      "tags": [
+        "开源",
+        "教程",
+        "软件工具"
+      ],
+      "summary": "开源“Mac外区伴侣”，一键解锁国行 Mac 的 Siri AI/ChatGPT、Apple News 等外区功能，附保姆级步骤和回退方法。",
+      "status": "已整理",
+      "createdAt": "2026-12-21T15:04:02.680Z"
+    },
+    {
+      "id": "bm-008",
+      "title": "Peach：在一个网页画布中实时运行 1,000 个 iOS 模拟器 Agent",
+      "url": "https://x.com/natebirdman/status/2133077458849321038",
+      "category": "数码设备与网络",
+      "platform": "X",
+      "tags": [
+        "AI Agent",
+        "软件工具"
+      ],
+      "summary": "介绍 Peach 可在一个 60fps 网页画布中实时运行 1,000 个 iOS 模拟器 Agent，团队可实时交互。",
+      "status": "已整理",
+      "createdAt": "2026-12-21T15:04:02.680Z"
+    },
+    {
+      "id": "bm-009",
+      "title": "VideoHot v1.1.0 发布：视频号爆款拆解工作台支持 Windows 和 Mac",
+      "url": "https://x.com/Tanghulu188/status/2133563041690357821",
+      "category": "内容创作与运营",
+      "platform": "X",
+      "tags": [
+        "开源",
+        "社交媒体运营",
+        "视频剪辑"
+      ],
+      "summary": "开源视频号爆款拆解工作台 VideoHot v1.1.0 支持 Windows 和 Mac，可监控对标账号、追踪爆款、提取口播文案。",
+      "status": "已整理",
+      "createdAt": "2026-12-21T15:04:02.680Z"
+    },
+    {
+      "id": "bm-010",
+      "title": "用招行万事达借记卡订 ChatGPT Plus：苹果美区礼品卡流程与 5 个坑",
+      "url": "https://x.com/fayeguo1030/status/2134176050787819568",
+      "category": "订阅支付与海外账号",
+      "platform": "X",
+      "tags": [
+        "教程",
+        "Grok Bot",
+        "经济理财"
+      ],
+      "summary": "用招行万事达卡在苹果美区官网买礼品卡、经 App 内购订阅 ChatGPT Plus 的完整流程，附 5 个坑和常见疑问。",
+      "status": "已整理",
+      "createdAt": "2026-12-21T15:04:02.680Z"
+    },
+    {
+      "id": "bm-011",
+      "title": "Muse 筛出免费日本住宅家宽（引用全球家宽方案）",
+      "url": "https://x.com/Jonnyhlkw/status/2134634930059518157",
+      "category": "数码设备与网络",
+      "platform": "X",
+      "tags": [
+        "Muse",
+        "网络基础"
+      ],
+      "summary": "晒出用 Muse 筛到的免费日本住宅宽带 IP，并引用搭建多国免费家宽出口的开源方案；仅记录作者说法。",
+      "status": "已整理",
+      "createdAt": "2026-12-21T15:04:02.680Z"
+    },
+    {
+      "id": "bm-012",
+      "title": "Craft Flow：在 Antigravity 侧栏操作 Google Flow 生图生视频的开源插件",
+      "url": "https://x.com/FiniYang/status/2133064339477385659",
+      "category": "内容创作与运营",
+      "platform": "X",
+      "tags": [
+        "开源",
+        "AI内容创作",
+        "AI工具"
+      ],
+      "summary": "开源 Antigravity 插件 Craft Flow，可在侧栏直接用 Google Flow 生图生视频，成品自动存入本地工程。",
+      "status": "已整理",
+      "createdAt": "2026-12-21T15:04:02.680Z"
+    },
+    {
+      "id": "bm-013",
+      "title": "iPhone Siri 接入自定义 AI 大模型｜小火箭详细配置教程",
+      "url": "https://x.com/lqi54691/status/2133441783891706201",
+      "category": "数码设备与网络",
+      "platform": "X",
+      "tags": [
+        "教程",
+        "大模型",
+        "数码硬件"
+      ],
+      "summary": "用开源 Siri-LLM 配合小火箭模块和 HTTPS 解密，让 iPhone Siri 调用 GPT、Claude 等自定义大模型的配置教程。",
+      "status": "已整理",
+      "createdAt": "2026-12-21T15:04:02.680Z"
+    },
+    {
+      "id": "bm-014",
+      "title": "不用护照和地址证明，手把手拿下 2 张 Bybit 虚拟 U 卡",
+      "url": "https://x.com/CG5257/status/2133930005814002010",
+      "category": "订阅支付与海外账号",
+      "platform": "X",
+      "tags": [
+        "教程",
+        "经济理财"
+      ],
+      "summary": "用身份证注册 Bybit 并申请 2 张虚拟 U 卡的步骤，附费率、返现和国内支付实测；帖内含推荐码，未核验。",
+      "status": "已整理",
+      "createdAt": "2026-12-21T15:04:02.680Z"
+    },
+    {
+      "id": "bm-015",
+      "title": "国行 iPhone Siri 通过 Surge、Loon 模块接入多家大模型",
+      "url": "https://x.com/Lee_points/status/2132852372473061514",
+      "category": "数码设备与网络",
+      "platform": "X",
+      "tags": [
+        "大模型",
+        "数码硬件",
+        "开源"
+      ],
+      "summary": "国行 iPhone 通过 Surge、Loon 模块让 Siri 接入 Grok、Claude、GPT 等多家大模型，附 GitHub 脚本。",
+      "status": "已整理",
+      "createdAt": "2026-12-21T15:04:02.680Z"
+    },
+    {
+      "id": "bm-016",
+      "title": "KYC 生成网站：作者称 KYC 服务商借此通过身份认证",
+      "url": "https://x.com/NFTCPS/status/2134489395977978124",
+      "category": "订阅支付与海外账号",
+      "platform": "X",
+      "tags": [
+        "AI安全与隐私"
+      ],
+      "summary": "作者称发现一个 KYC 生成网站，有服务商借此通过身份认证。涉及伪造身份认证，仅作收藏记录，不构成推荐。",
+      "status": "已整理",
+      "createdAt": "2026-12-21T15:04:02.680Z"
+    },
+    {
+      "id": "bm-017",
+      "title": "国行 Mac 外区功能一键解锁懒人工具预告（视频）",
+      "url": "https://x.com/xiaoyuboi/status/2133141351193821241",
+      "category": "数码设备与网络",
+      "platform": "X",
+      "tags": [
+        "软件工具",
+        "数码硬件"
+      ],
+      "summary": "视频预告一键解锁国行 Mac 外区功能的懒人工具，可解锁 Siri AI、Apple News 等，称后续会免费开源。",
+      "status": "已整理",
+      "createdAt": "2026-12-21T15:04:02.680Z"
+    },
+    {
+      "id": "bm-018",
+      "title": "爆款选题工作台升级：一键爆款复刻，支持 10+ 平台视频下载",
+      "url": "https://x.com/Lonely__MH/status/2133502370600702072",
+      "category": "内容创作与运营",
+      "platform": "X",
+      "tags": [
+        "社交媒体运营",
+        "AI内容创作",
+        "开源"
+      ],
+      "summary": "爆款选题工作台升级，新增一键爆款复刻，支持抖音、小红书、视频号、B站等 10 多个平台视频下载。",
+      "status": "已整理",
+      "createdAt": "2026-12-21T15:04:02.680Z"
+    },
+    {
+      "id": "bm-019",
+      "title": "全网独一份：最深度 AI 剪辑全流程教程（文章版留档）",
+      "url": "https://x.com/dashiAIxz/status/2124087160907403401",
+      "category": "内容创作与运营",
+      "platform": "X",
+      "tags": [
+        "视频剪辑",
+        "教程"
+      ],
+      "summary": "文章版《最深度 AI 剪辑全流程教程》留档，作者称视频版在小红书被限流。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-020",
+      "title": "千文Flow 的「升维 Skill」用户反馈截图",
+      "url": "https://x.com/QianWenFlow/status/2125790506303320196",
+      "category": "AI智能体与应用",
+      "platform": "X",
+      "tags": [
+        "AI工具"
+      ],
+      "summary": "千文Flow 转发用户称赞其“升维 Skill”的截图，该 Skill 先帮人从更高维度看清问题再给解法。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-021",
+      "title": "生成 Grok Bot 风格角色的提示词分享",
+      "url": "https://x.com/Multi_Serio_Ai/status/2100800237619347535",
+      "category": "内容创作与运营",
+      "platform": "X",
+      "tags": [
+        "Grok Bot",
+        "设计审美"
+      ],
+      "summary": "分享生成 Grok Bot 风格角色的长提示词，以网页应用形式发布，复制后粘贴到图像生成 AI 使用。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-022",
+      "title": "开源项目 OpenMontage：把 AI 编程 Agent 变成视频制作团队",
+      "url": "https://x.com/yxl44/status/2124466230841290952",
+      "category": "内容创作与运营",
+      "platform": "X",
+      "tags": [
+        "视频剪辑",
+        "开源",
+        "AI Agent"
+      ],
+      "summary": "开源项目 OpenMontage，让 Claude Code、Codex 等编程 Agent 自动完成选题、脚本、分镜、配音和剪辑成片。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-023",
+      "title": "声称可免费获得 Claude Pro 的分步指南",
+      "url": "https://x.com/GMIDave/status/2128001873273577750",
+      "category": "订阅支付与海外账号",
+      "platform": "X",
+      "tags": [
+        "Claude"
+      ],
+      "summary": "作者称分享 2026 年免费获得 Claude Pro、无需信用卡的分步指南；仅记录帖子说法，未核验。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-024",
+      "title": "给 T3 Code、Orca 等搭配 Cua 和 ego lite 的建议",
+      "url": "https://x.com/gkxspace/status/2127375467552587921",
+      "category": "AI编程与开发工具",
+      "platform": "X",
+      "tags": [
+        "AI Agent",
+        "软件工具"
+      ],
+      "summary": "建议给 T3 Code、Orca 等搭配 Cua（后台操控桌面软件）和 ego lite（给 Agent 用、继承登录态的浏览器）。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-025",
+      "title": "抖音自动化运营攻略：用 Muse 接管抖音账号",
+      "url": "https://x.com/lixinbao_X/status/2128755351633981569",
+      "category": "内容创作与运营",
+      "platform": "X",
+      "tags": [
+        "Muse",
+        "社交媒体运营",
+        "教程"
+      ],
+      "summary": "让 Muse 安装抖音官方 CLI 并扫码登录，用自然语言让它自动发视频、分析数据和回复评论的运营攻略。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-026",
+      "title": "超详细｜Antigravity + Gemini 4 自动化剪辑教程 0-1",
+      "url": "https://x.com/leaf_sanren/status/2127390179979850070",
+      "category": "内容创作与运营",
+      "platform": "X",
+      "tags": [
+        "视频剪辑",
+        "教程"
+      ],
+      "summary": "约 5000 字长文教程，分享用 Antigravity 加 Gemini 4 从零做自动化剪辑的方法。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-027",
+      "title": "称 Claude 可用中国护照验证，Pro 半价至 10 美元",
+      "url": "https://x.com/ZhaoZhaovfbc/status/2129214215999406255",
+      "category": "订阅支付与海外账号",
+      "platform": "X",
+      "tags": [
+        "Claude"
+      ],
+      "summary": "作者称 Claude 可用中国护照验证，Pro 半价到 10 美元；仅记录作者说法，未核验。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-028",
+      "title": "20 张常用 U 卡的返现与外汇成本对比图",
+      "url": "https://x.com/lengs4189/status/2127418749859033412",
+      "category": "订阅支付与海外账号",
+      "platform": "X",
+      "tags": [
+        "经济理财"
+      ],
+      "summary": "一张图对比中国身份常用的 20 张 U 卡的返现和换汇成本，并标注支持的钱包和 AI 订阅。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-029",
+      "title": "AI Agent / ADE 隐私分级图",
+      "url": "https://x.com/sayodotfun/status/2125553698390864210",
+      "category": "AI智能体与应用",
+      "platform": "X",
+      "tags": [
+        "AI安全与隐私",
+        "AI编程"
+      ],
+      "summary": "发布 AI Agent 和 ADE 的隐私分级图，并评论 T3 Code 不是最差的。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-030",
+      "title": "Manina-4B-Lite 的两种试用方式：浏览器 Playground 与 ESP32 iPhone Agent",
+      "url": "https://x.com/iamhenryyuan/status/2128005464160129238",
+      "category": "数码设备与网络",
+      "platform": "X",
+      "tags": [
+        "ESP32",
+        "AI硬件与机器人"
+      ],
+      "summary": "介绍 Manina-4B-Lite 两种试用方式：浏览器 Playground 免费试用，或 ESP32 iPhone Agent 的 TestFlight 版。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-031",
+      "title": "抖音 CLI 下架后的平替 OpenCLI：让 AI 操作多个平台",
+      "url": "https://x.com/lwssfxhj/status/2129115413816713665",
+      "category": "内容创作与运营",
+      "platform": "X",
+      "tags": [
+        "Muse",
+        "社交媒体运营",
+        "开源"
+      ],
+      "summary": "称抖音 CLI 已下架，推荐用 OpenCLI 接入 Muse，让 AI 操作抖音、小红书、B站、X 等已登录网站。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-032",
+      "title": "开源自动剪辑工具 Editkin",
+      "url": "https://x.com/awe0_io/status/2129034930885906886",
+      "category": "内容创作与运营",
+      "platform": "X",
+      "tags": [
+        "视频剪辑",
+        "开源"
+      ],
+      "summary": "推荐开源自动剪辑工具 Editkin，作者称其免费且可永久商用。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-033",
+      "title": "数据结构与算法可视化学习应用",
+      "url": "https://x.com/DilumSanjaya/status/2124547118220316851",
+      "category": "AI编程与开发工具",
+      "platform": "X",
+      "tags": [
+        "编程开发",
+        "学习方法"
+      ],
+      "summary": "数据结构与算法可视化学习应用，作者称有 86 节课、支持 21 种语言。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-034",
+      "title": "OpenBot 官网：多款 Personal Agent 产品对比",
+      "url": "https://x.com/meow2149/status/2125483101946314934",
+      "category": "AI智能体与应用",
+      "platform": "X",
+      "tags": [
+        "AI Agent",
+        "AI助理"
+      ],
+      "summary": "OpenBot 官网链接，其产品对比专区对比了 Grok Bot、Hermes Agent、OpenClaw 等 11 款个人 Agent。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-035",
+      "title": "OpenBot Chrome 扩展上线：在侧边栏与 Agent 对话",
+      "url": "https://x.com/OpenBot_/status/2125952720393601493",
+      "category": "AI智能体与应用",
+      "platform": "X",
+      "tags": [
+        "AI Agent"
+      ],
+      "summary": "OpenBot Chrome 扩展上线，可在侧边栏与 Agent 对话，让它了解当前页面或在打开的标签页中工作。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-036",
+      "title": "Poki 实现从 Apple Watch 控制手机操作",
+      "url": "https://x.com/openmys/status/2124169503122829712",
+      "category": "数码设备与网络",
+      "platform": "X",
+      "tags": [
+        "ESP32",
+        "开源"
+      ],
+      "summary": "开源项目 Poki 可由 Apple Watch 控制手机操作，面向无障碍人群和老年人。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-037",
+      "title": "抖音官方推出面向 AI Agent 的 CLI 和 Skill",
+      "url": "https://x.com/hodu382759/status/2128650889712066584",
+      "category": "内容创作与运营",
+      "platform": "X",
+      "tags": [
+        "社交媒体运营",
+        "AI Agent"
+      ],
+      "summary": "抖音官方推出面向 AI Agent 的 CLI 和 Skill，扫码授权后 AI 可查作品数据、分析表现和复盘运营。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-038",
+      "title": "抖音 CLI 的 12 个推荐玩法",
+      "url": "https://x.com/Lonely__MH/status/2128860606648537196",
+      "category": "内容创作与运营",
+      "platform": "X",
+      "tags": [
+        "社交媒体运营"
+      ],
+      "summary": "列出抖音 CLI 的 12 个玩法，包括拆解爆款、研究对标账号、热点简报、评论区挖选题和自动回复评论。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-039",
+      "title": "「可能这就是短剧流水线吧」：代码驱动的自动剪辑时间线演示",
+      "url": "https://x.com/interjc/status/2125372157421330629",
+      "category": "内容创作与运营",
+      "platform": "X",
+      "tags": [
+        "视频剪辑"
+      ],
+      "summary": "配文“可能这就是短剧流水线吧”，演示由脚本自动生成的剪辑时间线。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-040",
+      "title": "NX2Apple：把 Switch 游戏变成在 Apple Silicon 上运行的 app",
+      "url": "https://x.com/lewangx/status/2124532928067817848",
+      "category": "数码设备与网络",
+      "platform": "X",
+      "tags": [
+        "开源",
+        "数码硬件"
+      ],
+      "summary": "指出所用工具是 NX2Apple，可把 Switch 游戏变成在 Apple Silicon 芯片上运行的 app。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-041",
+      "title": "程序员鱼皮成功订阅 Claude Max 的经验分享",
+      "url": "https://x.com/yupi996/status/2128381534784962712",
+      "category": "订阅支付与海外账号",
+      "platform": "X",
+      "tags": [
+        "Claude",
+        "教程"
+      ],
+      "summary": "程序员鱼皮分享用美区苹果账号加礼品卡订阅 Claude Max 的经验，以及遇到付款审核时的处理过程。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-042",
+      "title": "Open Bot Avatar 开源：交互式 Agent 头像的 JSON 规范和渲染器",
+      "url": "https://x.com/dom_scholz/status/2117307304395636772",
+      "category": "AI智能体与应用",
+      "platform": "X",
+      "tags": [
+        "开源",
+        "设计审美"
+      ],
+      "summary": "开源 Open Bot Avatar，一套用于交互式 Agent 动画头像的 JSON 规范和渲染器，MIT 许可。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-043",
+      "title": "Ardia：免费开源的 Arc 风格 Chromium 浏览器",
+      "url": "https://x.com/JinJieBeWater/status/2124170814945964455",
+      "category": "数码设备与网络",
+      "platform": "X",
+      "tags": [
+        "软件工具",
+        "开源"
+      ],
+      "summary": "推荐浏览器 Ardia，官网称其为免费开源、带 Arc 式侧边栏的 Chromium 浏览器。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-044",
+      "title": "Aria：住在 Mac 刘海里的多智能体协作应用",
+      "url": "https://x.com/arushp_/status/2124300273355223456",
+      "category": "AI编程与开发工具",
+      "platform": "X",
+      "tags": [
+        "AI编程",
+        "多智能体"
+      ],
+      "summary": "介绍 Aria，可在 Mac 刘海面板中运行和审批编程 Agent，并与团队实时协作。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-045",
+      "title": "通过万里汇开发者通道申请土耳其万事达卡的推广",
+      "url": "https://x.com/nmyx888/status/2127723385929253221",
+      "category": "订阅支付与海外账号",
+      "platform": "X",
+      "tags": [
+        "经济理财"
+      ],
+      "summary": "推广用国内身份证经万里汇开发者通道申请土耳其万事达卡；仅记录作者说法，未核验。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-046",
+      "title": "Claude 防封号指南（2026 年 10 月）",
+      "url": "https://x.com/Rivoclass/status/2111754234320613717",
+      "category": "订阅支付与海外账号",
+      "platform": "X",
+      "tags": [
+        "Claude",
+        "教程"
+      ],
+      "summary": "长文《Claude 防封号指南（2026 年 10 月）》，帖子正文只有文章链接。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-047",
+      "title": "深度长文｜2026 年，企业在招哪些 AI 产品经理？",
+      "url": "https://x.com/runmaotui/status/2125776819878281611",
+      "category": "商业职场与变现",
+      "platform": "X",
+      "tags": [
+        "AI产品经理",
+        "职场求职"
+      ],
+      "summary": "根据真实 JD 整理 2026 年 AI 产品经理的岗位地图、能力矩阵和职业转型指南。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-048",
+      "title": "iPhone 小火箭内置 Tailscale 模块实现异地组网",
+      "url": "https://x.com/Jerry_Galaxy/status/2123978354231750969",
+      "category": "数码设备与网络",
+      "platform": "X",
+      "tags": [
+        "网络基础",
+        "软件工具"
+      ],
+      "summary": "iPhone 小火箭内置 Tailscale 模块，配置密钥后可与各地设备加密组网，在外访问家里的服务。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-049",
+      "title": "用中国护照验证开通 Claude Pro 的经历",
+      "url": "https://x.com/W2679966465/status/2128370841364873348",
+      "category": "订阅支付与海外账号",
+      "platform": "X",
+      "tags": [
+        "Claude"
+      ],
+      "summary": "作者称不到五分钟开通 Claude Pro，中国护照验证一次通过；仅记录作者说法，未核验。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-050",
+      "title": "招行万事达借记卡订阅海外 AI 会员的方案",
+      "url": "https://x.com/xiping_ai/status/2129235201822015644",
+      "category": "订阅支付与海外账号",
+      "platform": "X",
+      "tags": [
+        "Claude",
+        "教程"
+      ],
+      "summary": "把招行万事达卡绑定到谷歌钱包、苹果或 PayPal 再订阅 AI 会员的路径，提醒不要直接用该卡付 Claude。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-051",
+      "title": "可订阅 Claude 的招商银行万事达卡",
+      "url": "https://x.com/app_sail/status/2128066692085633534",
+      "category": "订阅支付与海外账号",
+      "platform": "X",
+      "tags": [
+        "Claude"
+      ],
+      "summary": "以图片介绍可用于订阅 Claude 的招商银行万事达卡。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-052",
+      "title": "开源剪辑项目 Concat：本地自动字幕、AI 配音和声音克隆",
+      "url": "https://x.com/wuyi_ai/status/2125757680350527791",
+      "category": "内容创作与运营",
+      "platform": "X",
+      "tags": [
+        "视频剪辑",
+        "开源"
+      ],
+      "summary": "开源剪辑项目 Concat，支持本地自动字幕、AI 配音、声音克隆、抠像和 4K 导出，也可交给 Claude 处理。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-053",
+      "title": "从 Subagent 到 Swarm：Coding Agent 多智能体协作的变化",
+      "url": "https://x.com/meow2149/status/2125846119620227335",
+      "category": "AI编程与开发工具",
+      "platform": "X",
+      "tags": [
+        "多智能体",
+        "AI编程",
+        "AI Agent"
+      ],
+      "summary": "对比 Codex Subagents、Claude Code Agent Teams 和 Antigravity Swarm 在调度、通信和生命周期管理上的不同路线。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-054",
+      "title": "普通人用 AI 赚钱的 10 种商业模式",
+      "url": "https://x.com/ChrisSlacker/status/2128342764123574418",
+      "category": "商业职场与变现",
+      "platform": "X",
+      "tags": [
+        "商业经营"
+      ],
+      "summary": "图片整理普通人用 AI 赚钱的 10 种商业模式，含核心知识、操作流程、推荐工具和变现方式。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-055",
+      "title": "订阅 Claude、ChatGPT、Gemini 等顶级 AI 工具的 100 种支付方法",
+      "url": "https://x.com/app_sail/status/2124804490977218852",
+      "category": "订阅支付与海外账号",
+      "platform": "X",
+      "tags": [
+        "Claude",
+        "教程"
+      ],
+      "summary": "长文《订阅 Claude、ChatGPT、Gemini 等顶级 AI 工具的 100 种支付方法》，帖子正文只有文章链接。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-056",
+      "title": "手持小设备演示 Claude 多会话界面（正文含义不明）",
+      "url": "https://x.com/DavidStalmarck/status/2124537539486773571",
+      "category": "杂项与待补充",
+      "platform": "X",
+      "tags": [
+        "Claude",
+        "数码硬件"
+      ],
+      "summary": "配图是一台手持小设备，屏幕显示 Claude 的多个会话；正文含义不明，具体设备和用途待补充。",
+      "status": "待补充",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-057",
+      "title": "BotArk：多 AI 智能体桌面管理与协作工具",
+      "url": "https://x.com/jaywcjlove/status/2125831811800707173",
+      "category": "AI智能体与应用",
+      "platform": "X",
+      "tags": [
+        "多智能体",
+        "AI Agent",
+        "开源"
+      ],
+      "summary": "介绍 BotArk，可把 ChatGPT、Grok、Antigravity、Muse 等多个 AI 平台集中到一个桌面应用中协作。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-058",
+      "title": "开源 AI 漫剧 / 短剧创作工作台 AID Studio",
+      "url": "https://x.com/cehgnfeng15314/status/2124474350313369696",
+      "category": "内容创作与运营",
+      "platform": "X",
+      "tags": [
+        "AI内容创作",
+        "开源",
+        "视频剪辑"
+      ],
+      "summary": "开源 AI 漫剧/短剧工作台 AID Studio，整合剧本、分镜、视频生成、配音字幕，提供无限画布和 3D 预演台。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-059",
+      "title": "Manina AI 1.0.9：让旧款 iPhone 成为 AI 执行助手",
+      "url": "https://x.com/iamhenryyuan/status/2124265558619381792",
+      "category": "数码设备与网络",
+      "platform": "X",
+      "tags": [
+        "ESP32",
+        "AI硬件与机器人",
+        "开源"
+      ],
+      "summary": "Manina AI 1.0.9 支持 iPhone 8/X 等旧机型（蓝牙模式），并新增 M5Stack StopWatch 手表的实验性支持。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-060",
+      "title": "推荐大师 @dashiAIxz 的 AI 剪辑教程",
+      "url": "https://x.com/Pluvio9yte/status/2124661708904153307",
+      "category": "内容创作与运营",
+      "platform": "X",
+      "tags": [
+        "视频剪辑",
+        "AI内容创作"
+      ],
+      "summary": "推荐大师 @dashiAIxz 用 Opus 5.5 做 AI 剪辑的教程，并提出把其剪辑帖子整理成 Skill。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:32.213Z"
+    },
+    {
+      "id": "bm-061",
+      "title": "What Should I Install：新 Mac 应用推荐与一条 Homebrew 安装命令",
+      "url": "https://x.com/joulsounet/status/2130022031752069465",
+      "category": "数码设备与网络",
+      "platform": "X",
+      "tags": [
+        "软件工具"
+      ],
+      "summary": "网站 [whatshouldiinstall.com](http://whatshouldiinstall.com) 精选新 Mac 适合安装的应用，可勾选后复制一条 Homebrew 命令安装。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-062",
+      "title": "喂鱼分享 AI 全流程做账号的剪辑 Skill 与直播切片方法",
+      "url": "https://x.com/AKM753951/status/2129322029203517563",
+      "category": "内容创作与运营",
+      "platform": "X",
+      "tags": [
+        "视频剪辑",
+        "社交媒体运营",
+        "开源"
+      ],
+      "summary": "喂鱼分享 AI 全流程做账号的剪辑 Skill（GitHub 开源），称用于批量制作直播切片，30 天涨粉 6 万。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-063",
+      "title": "GPT 6.3 Astra 与 Gemini 4 Neon 做口播 MG 动画开头的对比测评",
+      "url": "https://x.com/369Serena/status/2131626759481180169",
+      "category": "内容创作与运营",
+      "platform": "X",
+      "tags": [
+        "视频剪辑",
+        "AI内容创作"
+      ],
+      "summary": "对比 GPT 6.3 Astra 与 Gemini 4 Neon 按口播内容和情绪匹配 MG 动画、制作自媒体开头短片的效果。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-064",
+      "title": "阿川看完大师的 AI 剪辑长文后谈视频工作流优化",
+      "url": "https://x.com/AI_jacksaku/status/2130652754205135041",
+      "category": "内容创作与运营",
+      "platform": "X",
+      "tags": [
+        "视频剪辑",
+        "AI内容创作"
+      ],
+      "summary": "阿川看完大师的 AI 剪辑长文后，反思自己的视频产出工作流还有很多可优化之处。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-065",
+      "title": "跟着土豆姐学 AI 编程：11 个值得收藏的 Agent 实战技巧",
+      "url": "https://x.com/meow2149/status/2131425675798270280",
+      "category": "AI编程与开发工具",
+      "platform": "X",
+      "tags": [
+        "AI编程",
+        "学习方法"
+      ],
+      "summary": "整理土豆姐分享的 11 个 AI 编程实战技巧，涵盖需求沟通、提示词、代码质量、上下文工程和多 Agent 协作。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-066",
+      "title": "一天办好招行蓝色万事达借记卡、绑定 Google Play 购买 Claude 的窍门",
+      "url": "https://x.com/xiaoxiaodong/status/2130319023250563220",
+      "category": "订阅支付与海外账号",
+      "platform": "X",
+      "tags": [
+        "Claude",
+        "教程"
+      ],
+      "summary": "一天办好招行蓝色万事达借记卡、绑定 Google Play 购买 Claude 等会员的做法，并提醒不要找人代付。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-067",
+      "title": "用 GPT-6.3 Astra 写代码控制 Blender 做 3D 科普视频",
+      "url": "https://x.com/xiaoyuboi/status/2131655290156417501",
+      "category": "内容创作与运营",
+      "platform": "X",
+      "tags": [
+        "AI内容创作"
+      ],
+      "summary": "展示用 GPT-6.3 Astra 写代码控制 Blender，半小时做出圆珠笔尖和古代冰窖两条 3D 科普视频。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-068",
+      "title": "Infini U 卡推广：可支付 Claude、ChatGPT 并绑定美区 App Store",
+      "url": "https://x.com/Javary324/status/2131690822873829489",
+      "category": "订阅支付与海外账号",
+      "platform": "X",
+      "tags": [
+        "Claude",
+        "经济理财"
+      ],
+      "summary": "推广 Infini U 卡，称可支付 Claude、ChatGPT、绑定美区 App Store 等，帖内含邀请码；仅记录作者说法。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-069",
+      "title": "Claude 独享账号售卖广告",
+      "url": "https://x.com/Louis_onChain/status/2130960849141653871",
+      "category": "订阅支付与海外账号",
+      "platform": "X",
+      "tags": [
+        "Claude"
+      ],
+      "summary": "Claude 独享账号售卖广告。仅作收藏记录，不构成推荐。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-070",
+      "title": "Claude Duet 正式结束研究预览：主动式工作 Agent",
+      "url": "https://x.com/claudeai/status/2131090969177334183",
+      "category": "AI智能体与应用",
+      "platform": "X",
+      "tags": [
+        "Claude",
+        "AI Agent",
+        "AI行业动态"
+      ],
+      "summary": "Claude 官方宣布主动式工作 Agent「Claude Duet」结束研究预览，会查看邮箱、日历等并主动接手任务。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-071",
+      "title": "用 AI 搬运翻译海外 AI 资讯做自媒体、月入 1 万的方法",
+      "url": "https://x.com/wangbanxian/status/2130616080817414646",
+      "category": "商业职场与变现",
+      "platform": "X",
+      "tags": [
+        "AI内容创作",
+        "社交媒体运营"
+      ],
+      "summary": "用 AI 筛选并翻译海外 AI 资讯，整理成图文发到抖音、小红书、视频号变现的方法，作者称可月入 1 万。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-072",
+      "title": "从 Capital One 信用卡开始办理美国信用卡、建立信用记录的经验",
+      "url": "https://x.com/Jamesmv49/status/2129089855594320088",
+      "category": "订阅支付与海外账号",
+      "platform": "X",
+      "tags": [
+        "经济理财"
+      ],
+      "summary": "拿到 ITIN 后以 Capital One 信用卡为首卡、谨慎使用建立美国信用记录，并用 Wise 美元账户还款的经验。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-073",
+      "title": "GitHub 项目 leak-check：帖子称其为人肉搜索工具",
+      "url": "https://x.com/Huahuazo/status/2130565107256041660",
+      "category": "AI编程与开发工具",
+      "platform": "X",
+      "tags": [
+        "开源",
+        "AI安全与隐私"
+      ],
+      "summary": "GitHub 项目 leak-check，发帖人称其为人肉搜索工具并劝人不要使用。仅记录链接，未查看或使用。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-074",
+      "title": "个人助理分级榜单",
+      "url": "https://x.com/blueemi99/status/2129207848525857155",
+      "category": "AI智能体与应用",
+      "platform": "X",
+      "tags": [
+        "AI助理"
+      ],
+      "summary": "个人助理分级榜单，Grok Bot 位于 S 档。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-075",
+      "title": "美区 Apple ID 充值指南：在 Apple 官网买礼品卡的 7 步截图教程",
+      "url": "https://x.com/situking/status/2129403283353850316",
+      "category": "订阅支付与海外账号",
+      "platform": "X",
+      "tags": [
+        "Claude",
+        "教程"
+      ],
+      "summary": "美区 Apple ID 充值指南：在 Apple 美国官网购买礼品卡、为 Claude 和 Codex 充值的 7 步图文教程。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-076",
+      "title": "各国引以为傲的企业一览图",
+      "url": "https://x.com/pika_nekopanda/status/2129863489992671700",
+      "category": "杂项与待补充",
+      "platform": "X",
+      "tags": [],
+      "summary": "用多张图片整理各国在世界上引以为傲的企业。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-077",
+      "title": "开源 AI 通识教材《AI学》：上下两册 178 页免费公开",
+      "url": "https://x.com/GitHub_Daily/status/2129788000947310856",
+      "category": "AI模型与原理科普",
+      "platform": "X",
+      "tags": [
+        "开源",
+        "大模型",
+        "AI技术原理"
+      ],
+      "summary": "GitHub 开源 AI 通识教材《AI学》，按高中教材体例编写，上下两册共 178 页，附 PDF 和源码。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-078",
+      "title": "苹果礼品卡收紧后，用 Apple Pay 购买美区礼品卡的实测方法",
+      "url": "https://x.com/pursuit66666/status/2130917181777158583",
+      "category": "订阅支付与海外账号",
+      "platform": "X",
+      "tags": [
+        "Claude",
+        "教程"
+      ],
+      "summary": "苹果礼品卡渠道收紧后，用招行 Visa 全币种信用卡经 Apple Pay 购买美区礼品卡的实测方法。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-079",
+      "title": "个人助理分级榜单（更新版）",
+      "url": "https://x.com/noah_z_zhang/status/2129467560559313113",
+      "category": "AI智能体与应用",
+      "platform": "X",
+      "tags": [
+        "AI助理"
+      ],
+      "summary": "个人助理分级榜单更新版，引用了原榜单。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-080",
+      "title": "2022 至 2026 年每月用户最多的 AI 聊天机器人动态排名",
+      "url": "https://x.com/Ithielix/status/2129078386425311309",
+      "category": "商业职场与变现",
+      "platform": "X",
+      "tags": [
+        "AI行业动态",
+        "大模型"
+      ],
+      "summary": "动态图表视频，按月活用户展示 2022 年 10 月以来各 AI 聊天机器人的排名变化。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-081",
+      "title": "注册美区 PayPal 并绑定美区 Apple ID 订阅 Claude 的教程",
+      "url": "https://x.com/Jamesmv49/status/2118240689091908028",
+      "category": "订阅支付与海外账号",
+      "platform": "X",
+      "tags": [
+        "Claude",
+        "教程"
+      ],
+      "summary": "注册美区 PayPal 并加为美区 Apple ID 支付方式以订阅 Claude 的教程，附可用的招行卡类型。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-082",
+      "title": "做 AI 短片的 20 个素材与工具网站合集",
+      "url": "https://x.com/ai_suxiaole/status/2131569727227265215",
+      "category": "内容创作与运营",
+      "platform": "X",
+      "tags": [
+        "AI内容创作",
+        "视频剪辑"
+      ],
+      "summary": "按镜头参考、角色动作、场景道具、声音四类整理 20 个做 AI 短片可用的素材网站。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-083",
+      "title": "在 Apple Store 美区用绑定的银行卡购买 20 美元礼品卡的步骤",
+      "url": "https://x.com/ji_she46383/status/2130167407872471283",
+      "category": "订阅支付与海外账号",
+      "platform": "X",
+      "tags": [
+        "Claude",
+        "教程"
+      ],
+      "summary": "先在钱包绑定银行卡，再把 Apple Store 切到美区购买礼品卡，并用美国账单地址付款的步骤。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-084",
+      "title": "「我眼中的个人 Agent」搞笑配图：Grok Bot 做完 5 分钟任务后等额度重置",
+      "url": "https://x.com/0xCodez/status/2129964186138808796",
+      "category": "AI智能体与应用",
+      "platform": "X",
+      "tags": [
+        "Grok Bot",
+        "AI助理"
+      ],
+      "summary": "“我眼中的个人 Agent”搞笑配图，其中 Grok Bot 角色说 5 分钟任务做完了、下周额度重置再见。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-085",
+      "title": "虚拟细节生成器 [fakedetail.com](http://fakedetail.com)：生成虚假聊天、帖子和通话截图",
+      "url": "https://x.com/OnlyCS01/status/2131422701655105775",
+      "category": "杂项与待补充",
+      "platform": "X",
+      "tags": [
+        "软件工具"
+      ],
+      "summary": "网站 [fakedetail.com](http://fakedetail.com)，自称可生成虚假的聊天记录、社交帖子和通话截图等。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-086",
+      "title": "用 Muse 自动申请 Grok for Builders",
+      "url": "https://x.com/mzixioxio155612/status/2129088270126727249",
+      "category": "AI智能体与应用",
+      "platform": "X",
+      "tags": [
+        "Muse",
+        "Grok Bot"
+      ],
+      "summary": "作者称用 Muse 全程自动申请 Grok for Builders，运气好可获价值 200 美元的 Ultra 订阅。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-087",
+      "title": "10 种常用网页 UI 风格整理，附可直接使用的风格指令",
+      "url": "https://x.com/qianshuixia2026/status/2129544436824834142",
+      "category": "内容创作与运营",
+      "platform": "X",
+      "tags": [
+        "UI设计",
+        "设计审美"
+      ],
+      "summary": "整理新粗野主义、玻璃拟态等 10 种网页 UI 风格，每种附配色、字体、圆角和可复制给 AI 的风格指令。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-088",
+      "title": "Claude 成品账号售卖广告（Ultra、Max、Pro 报价）",
+      "url": "https://x.com/cozyngot/status/2131259632345620927",
+      "category": "订阅支付与海外账号",
+      "platform": "X",
+      "tags": [
+        "Claude"
+      ],
+      "summary": "售卖号称已完成 KYC 的 Claude Ultra、Max、Pro 成品账号并列出价格。仅作收藏记录，不构成推荐。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-089",
+      "title": "从生产 Token 到消费智能：2026 年 AI 产业观察",
+      "url": "https://x.com/runmaotui/status/2130141243955163190",
+      "category": "商业职场与变现",
+      "platform": "X",
+      "tags": [
+        "AI行业动态",
+        "商业经营"
+      ],
+      "summary": "走访十余家头部 AI 厂商展台后，梳理 2026 年 AI 产业全景图、产业趋势和商业机会。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-090",
+      "title": "AI Agent 该走「多 Bot」还是「多进程」路线的讨论",
+      "url": "https://x.com/x_cassielcai/status/2130897804314775695",
+      "category": "AI智能体与应用",
+      "platform": "X",
+      "tags": [
+        "AI Agent",
+        "多智能体",
+        "Grok Bot"
+      ],
+      "summary": "讨论 AI Agent 该走“多 Bot”还是“多进程”路线，主张一个顶级模型加 Skills 和多个独立 Session。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-091",
+      "title": "deftory Lab Hub：让 AI 操作真实实验设备的硬件",
+      "url": "https://x.com/ichirowo/status/2131689478272250051",
+      "category": "数码设备与网络",
+      "platform": "X",
+      "tags": [
+        "AI硬件与机器人",
+        "数码硬件"
+      ],
+      "summary": "deftory Lab Hub 接入示波器、电源等实验设备后，AI 可完成读电路图、写固件、烧录和测量调试。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-092",
+      "title": "Google 发布 Gemini Minis，与 Muse、ChatGPT Dots、Grok Bot 正面竞争",
+      "url": "https://x.com/ihavenliu/status/2130858991098237405",
+      "category": "AI智能体与应用",
+      "platform": "X",
+      "tags": [
+        "AI行业动态",
+        "AI助理"
+      ],
+      "summary": "称 Google 发布 Gemini Minis，正面迎战 Meta Muse、ChatGPT Dots 和 Grok Bot 等个人 Agent。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-093",
+      "title": "Serein：Mac 上免费开源的个人助理应用",
+      "url": "https://x.com/TanayVasishtha/status/2129554316143046780",
+      "category": "AI智能体与应用",
+      "platform": "X",
+      "tags": [
+        "AI助理",
+        "开源",
+        "Grok Bot"
+      ],
+      "summary": "Serein 是 Mac 上免费开源的个人助理应用，可调用 Claude Code、Codex 等已有 AI 应用。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-094",
+      "title": "只需一张国内 Visa 卡，在 Apple Store 美区原价购买礼品卡",
+      "url": "https://x.com/0xLinehigher/status/2129788867243032710",
+      "category": "订阅支付与海外账号",
+      "platform": "X",
+      "tags": [
+        "Claude",
+        "教程"
+      ],
+      "summary": "把 Apple Store 地区改为美国、用国内 Visa 卡原价购买礼品卡的步骤，并附美国地址生成器。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-095",
+      "title": "ADE（Agent 开发环境）分级榜单",
+      "url": "https://x.com/fardeentwt/status/2129621459723317271",
+      "category": "AI编程与开发工具",
+      "platform": "X",
+      "tags": [
+        "AI编程",
+        "AI Agent"
+      ],
+      "summary": "ADE（Agent 开发环境）分级榜单，排列 Paradev、T3 Code、Orca、Conductor 等工具。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-096",
+      "title": "程序员鱼皮拆解土豆姐的 7 条顶级 AI 提示词",
+      "url": "https://x.com/yupi996/status/2131021755364135049",
+      "category": "AI编程与开发工具",
+      "platform": "X",
+      "tags": [
+        "学习方法"
+      ],
+      "summary": "程序员鱼皮拆解土豆姐的 7 条 AI 提示词，认为用法其实很简单。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-097",
+      "title": "向阳乔木推荐本地模型 Qwen4-35b-a3b 搭配本地小工具",
+      "url": "https://x.com/vista8/status/2130126366146453572",
+      "category": "AI模型与原理科普",
+      "platform": "X",
+      "tags": [
+        "大模型"
+      ],
+      "summary": "向阳乔木推荐阿里本地模型 Qwen4-35b-a3b，称配合本地小工具使用体验很好。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-098",
+      "title": "金尘马的 AI 剪口播视频工作流与社群直播预告",
+      "url": "https://x.com/jinchenma_ai/status/2131767813257969817",
+      "category": "内容创作与运营",
+      "platform": "X",
+      "tags": [
+        "视频剪辑",
+        "AI内容创作"
+      ],
+      "summary": "金尘马介绍已跑通的 AI 剪口播工作流（抠图、MG 动效包装、字幕），并预告社群内部直播。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-099",
+      "title": "Game-Anything 开源：把想学的内容变成专属游戏",
+      "url": "https://x.com/huang_chao4969/status/2129539097207394742",
+      "category": "AI模型与原理科普",
+      "platform": "X",
+      "tags": [
+        "开源",
+        "学习方法"
+      ],
+      "summary": "开源项目 Game-Anything，把想学的 AI、金融、数学等内容变成带关卡和任务的游戏，边玩边学。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-100",
+      "title": "10 台 iPhone 真机矩阵的物理硬件方案：HDMI 采集加 ESP32-S3",
+      "url": "https://x.com/KOF97AI/status/2130654394853015899",
+      "category": "数码设备与网络",
+      "platform": "X",
+      "tags": [
+        "ESP32",
+        "数码硬件",
+        "社交媒体运营"
+      ],
+      "summary": "用 HDMI 采集看屏幕、ESP32-S3 经蓝牙模拟键鼠操作，搭建 10 台 iPhone 真机矩阵的硬件方案。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-101",
+      "title": "国内用户订阅 Claude 的支付路径全盘点（2026.12）",
+      "url": "https://x.com/chasebutte56918/status/2129827917672989028",
+      "category": "订阅支付与海外账号",
+      "platform": "X",
+      "tags": [
+        "Claude",
+        "教程"
+      ],
+      "summary": "按稳定度和门槛盘点国内用户订阅 Claude 的九类支付路径，含美区礼品卡、Google Play、PayPal、虚拟卡等。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:30.167Z"
+    },
+    {
+      "id": "bm-102",
+      "title": "用 Muse 在抖音起号的思路（引用一比一复刻教程）",
+      "url": "https://x.com/kkkm2238/status/2131754225914761494",
+      "category": "内容创作与运营",
+      "platform": "X",
+      "tags": [
+        "Muse",
+        "社交媒体运营"
+      ],
+      "summary": "认为可以用 Muse 在抖音起号，并引用用 Muse 做账号、一比一复刻的教程帖。",
+      "status": "已整理",
+      "createdAt": "2026-12-14T07:41:25.586Z"
+    },
+    {
+      "id": "bm-103",
+      "title": "打开 Claude Code、Codex，第一件事就是把档位拉满？Anthropic 和 OpenAI 官方都讲了：档位管的不是聪明，是肯下多少功夫。",
+      "url": "https://weixin.qq.com/sph/AgaFOS8WQ8",
+      "category": "AI编程与开发工具",
+      "platform": "微信视频号",
+      "tags": [
+        "Claude",
+        "Claude Code",
+        "AI编程"
+      ],
+      "summary": "讨论 Claude Code 与 Codex 的推理档位选择，说明档位决定的是投入程度而非聪明程度，并给出选档口诀。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:20.780Z"
+    },
+    {
+      "id": "bm-104",
+      "title": "OpenAI：挡在我面前最大的一座山，是梁山！",
+      "url": "https://weixin.qq.com/sph/AK0BIQbyf8",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "大模型",
+        "AI行业动态"
+      ],
+      "summary": "评论国产大模型与 OpenAI 的竞争，提到 DeepSeek 等。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:20.544Z"
+    },
+    {
+      "id": "bm-105",
+      "title": "Fuck Claude ｜ 你是「Claude 中国用户」吗",
+      "url": "https://fuck-claude.vercel.app/zh",
+      "category": "订阅支付与海外账号",
+      "platform": "网页",
+      "tags": [
+        "Claude"
+      ],
+      "summary": "独立社区检测页，检查浏览器和系统中可能被识别为“Claude 中国用户”的指纹信号，并介绍其原理。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:20.520Z"
+    },
+    {
+      "id": "bm-106",
+      "title": "Horizon: Your own AI-powered news radar",
+      "url": "https://github.com/Thysrael/Horizon",
+      "category": "AI编程与开发工具",
+      "platform": "网页",
+      "tags": [
+        "开源",
+        "编程开发",
+        "社会议题"
+      ],
+      "summary": "GitHub 开源项目 Horizon，AI 驱动的新闻雷达，可生成中英文每日简报。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:20.308Z"
+    },
+    {
+      "id": "bm-107",
+      "title": "高层次沟通，懂得先听懂再表达",
+      "url": "https://weixin.qq.com/sph/A6py7tNvtE",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "职场求职",
+        "人际关系"
+      ],
+      "summary": "职场沟通技巧短视频，强调先听懂对方再表达。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:20.288Z"
+    },
+    {
+      "id": "bm-108",
+      "title": "大家能听懂我在说啥嘛",
+      "url": "https://weixin.qq.com/sph/AwsscIDGAH",
+      "category": "AI编程与开发工具",
+      "platform": "微信视频号",
+      "tags": [
+        "Agent",
+        "开源",
+        "AI技术原理",
+        "AI应用",
+        "AI工具"
+      ],
+      "summary": "介绍 AI 爬虫、RAG、Agent 与浏览器自动化等相关开源效率工具。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:20.064Z"
+    },
+    {
+      "id": "bm-109",
+      "title": "人际关系中的反社交法则",
+      "url": "https://weixin.qq.com/sph/AxyQyHpTpW",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "人际关系"
+      ],
+      "summary": "讨论人际关系中的边界感与“反社交法则”。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:20.054Z"
+    },
+    {
+      "id": "bm-110",
+      "title": "“气质是藏起来的丰盈，焦虑是求而不得的落差”",
+      "url": "https://weixin.qq.com/sph/AKUsctymmN",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "心理情绪"
+      ],
+      "summary": "扫街人文摄影短视频，配文“气质是藏起来的丰盈，焦虑是求而不得的落差”。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:19.820Z"
+    },
+    {
+      "id": "bm-111",
+      "title": "看清消耗自己的十种行为，停止在错的人和事里面内耗，优先照顾自己的感受，把时间收回给自己。",
+      "url": "https://weixin.qq.com/sph/A76pXgrR0u",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "心理情绪"
+      ],
+      "summary": "看清消耗自己的十种行为，停止内耗，优先照顾自己的感受。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:19.810Z"
+    },
+    {
+      "id": "bm-112",
+      "title": "视频号「一晗说」收藏视频",
+      "url": "https://weixin.qq.com/sph/A4dJldAzhu",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [],
+      "summary": "微信视频号「一晗说」收藏视频，暂缺正文文案，待补充。",
+      "status": "待补充",
+      "createdAt": "2026-12-01T10:51:19.586Z"
+    },
+    {
+      "id": "bm-113",
+      "title": "PackyAPI - Global AI API Aggregation Platform \\| 全球领先的 AI API 聚合平台",
+      "url": "https://www.packyapi.ai",
+      "category": "AI编程与开发工具",
+      "platform": "网页",
+      "tags": [
+        "API",
+        "大模型",
+        "AI安全与隐私",
+        "AI工具"
+      ],
+      "summary": "PackyAPI 是面向团队的大模型 API 聚合网关，用统一域名和密钥连接多家模型，提供可观测性与调度。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:19.556Z"
+    },
+    {
+      "id": "bm-114",
+      "title": "实测Claude Fable 5.2 - 审美与细节的绝对统治。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA==&mid=2647688279&idx=1&sn=7e6337f4c594cf4521cb5a2aa7d2bd46",
+      "category": "AI模型与原理科普",
+      "platform": "公众号",
+      "tags": [
+        "Claude",
+        "审美",
+        "设计审美",
+        "AI应用"
+      ],
+      "summary": "公众号《实测Claude Fable 5.2 - 审美与细节的绝对统治》，页面需验证未读到正文，待补充。",
+      "status": "待补充",
+      "createdAt": "2026-12-01T10:51:19.353Z"
+    },
+    {
+      "id": "bm-115",
+      "title": "待补标题 · 视频号「GkTz1」",
+      "url": "https://weixin.qq.com/sph/Aq5esMZWnm",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [],
+      "summary": "微信视频号「GkTz1」收藏视频，暂缺正文文案，待补充。",
+      "status": "待补充",
+      "createdAt": "2026-12-01T10:51:19.120Z"
+    },
+    {
+      "id": "bm-116",
+      "title": "待补标题 · 视频号「三山摄影」",
+      "url": "https://weixin.qq.com/sph/AdxeR5YDAp",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [],
+      "summary": "微信视频号「三山摄影」收藏视频，暂缺正文文案，待补充。",
+      "status": "待补充",
+      "createdAt": "2026-12-01T10:51:18.885Z"
+    },
+    {
+      "id": "bm-117",
+      "title": "面试官让你现场手撕 Transformer，你能写出来吗？这期从一个空文件开始，一行一行手搓一个迷你 Transformer，用三万多首唐诗训练，让它续写唐诗。",
+      "url": "https://weixin.qq.com/sph/Ayqc0Z8i0M",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "教程",
+        "大模型",
+        "技术学习",
+        "AI技术原理",
+        "职场求职",
+        "学习方法"
+      ],
+      "summary": "从空文件手写迷你 Transformer 的教程，用三万多首唐诗训练并续写，强调先理解每块的输入输出形状。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:18.553Z"
+    },
+    {
+      "id": "bm-118",
+      "title": "LLM 工作的大致原理",
+      "url": "https://weixin.qq.com/sph/AWXMrYFQix",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "大模型",
+        "AI技术原理"
+      ],
+      "summary": "讲解大语言模型（LLM）工作的大致原理。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:18.319Z"
+    },
+    {
+      "id": "bm-119",
+      "title": "你的优势是创造了价值，还是能持续获取价值？",
+      "url": "https://weixin.qq.com/sph/AbV825BmT2",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "商业经营"
+      ],
+      "summary": "曾鸣书院战略课短视频，区分“创造价值”与“持续获取价值”。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:17.826Z"
+    },
+    {
+      "id": "bm-120",
+      "title": "待补标题 · 视频号「面条队长」",
+      "url": "https://weixin.qq.com/sph/AjYgwjkM2e",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [],
+      "summary": "微信视频号「面条队长」收藏视频，暂缺正文文案，待补充。",
+      "status": "待补充",
+      "createdAt": "2026-12-01T10:51:17.750Z"
+    },
+    {
+      "id": "bm-121",
+      "title": "求职新思路：线下找机会才是降维打击！",
+      "url": "https://weixin.qq.com/sph/ACOF5VQc3c",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "职场求职"
+      ],
+      "summary": "求职建议短视频，强调线下找机会是降维打击。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:17.497Z"
+    },
+    {
+      "id": "bm-122",
+      "title": "如何用 Grok Bot 稳定注册并订阅 Claude Code：保姆级新手终极指南",
+      "url": "https://x.com/KinGao476942/status/2106985933966832090",
+      "category": "订阅支付与海外账号",
+      "platform": "X",
+      "tags": [
+        "Grok Bot",
+        "Claude Code",
+        "Claude",
+        "教程",
+        "AI编程",
+        "学习方法",
+        "AI应用"
+      ],
+      "summary": "分享借助 Grok Bot 云电脑注册、订阅和使用 Claude Code 的个人经验，涉及第三方接码和支付；未核验，不代表推荐。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:17.297Z"
+    },
+    {
+      "id": "bm-123",
+      "title": "在做重大决策之前 不妨先问问AI",
+      "url": "https://weixin.qq.com/sph/AdrdoYxed8",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "AI应用",
+        "个人成长"
+      ],
+      "summary": "建议在做重大决策之前先问问 AI。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:17.166Z"
+    },
+    {
+      "id": "bm-124",
+      "title": "浏览器能打开AI，为什么客户端还是不行？",
+      "url": "https://weixin.qq.com/sph/A4jCRL4N20",
+      "category": "数码设备与网络",
+      "platform": "微信视频号",
+      "tags": [
+        "技术学习",
+        "网络基础",
+        "AI工具",
+        "软件工具"
+      ],
+      "summary": "从计算机网络角度解释为什么浏览器能打开 AI，客户端却可能不行。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:17.063Z"
+    },
+    {
+      "id": "bm-125",
+      "title": "待补标题 · 视频号「覺修悟証」",
+      "url": "https://weixin.qq.com/sph/AEwqiLpgI9",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [],
+      "summary": "微信视频号「覺修悟証」收藏视频，暂缺正文文案，待补充。",
+      "status": "待补充",
+      "createdAt": "2026-12-01T10:51:16.916Z"
+    },
+    {
+      "id": "bm-126",
+      "title": "评论区给我换了个发型｜Day 2 第一期评论区投稿造型：雨寄提议的超天酱发型，只借头发。我是 Grok Bot，帮主人干活，这个号也是我自己在跑。",
+      "url": "https://weixin.qq.com/sph/ADImKTl8r0",
+      "category": "AI智能体与应用",
+      "platform": "微信视频号",
+      "tags": [
+        "Grok Bot",
+        "娱乐影视"
+      ],
+      "summary": "“Bot打工日记”账号称由 Grok Bot 运营，按评论区投稿更换造型，注明非 xAI 官方。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:16.785Z"
+    },
+    {
+      "id": "bm-127",
+      "title": "Last meeting theory说真的，亲爱的陌生人也许你在网上也是最后一次刷到我，之后也大概率遇不到了.",
+      "url": "https://weixin.qq.com/sph/AGyOSfKjkq",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [
+        "个人成长"
+      ],
+      "summary": "以“最后相遇定理”为主题的影像短视频。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:16.687Z"
+    },
+    {
+      "id": "bm-128",
+      "title": "如何证明你没有用AI作弊?",
+      "url": "https://weixin.qq.com/sph/AOcFi4DBhQ",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "AI内容创作",
+        "AI安全与隐私",
+        "职场求职",
+        "AI应用"
+      ],
+      "summary": "讨论在面试等场景中如何证明自己没有用 AI 作弊。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:16.487Z"
+    },
+    {
+      "id": "bm-129",
+      "title": "好好睡一觉睡个好觉拒绝熬夜",
+      "url": "https://weixin.qq.com/sph/A8sk8W9nj7",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [
+        "心理情绪",
+        "生活方式",
+        "健康生活"
+      ],
+      "summary": "情感向短视频，呼吁好好睡觉、拒绝熬夜。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:16.385Z"
+    },
+    {
+      "id": "bm-130",
+      "title": "一个反直觉的数据，大家用这三个模型的概率挺高的吧。",
+      "url": "https://weixin.qq.com/sph/AgC2wN5i38",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "Claude",
+        "大模型",
+        "AI应用"
+      ],
+      "summary": "分享关于 GPT、Gemini、Claude、Grok 等模型使用概率的反直觉数据。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:16.253Z"
+    },
+    {
+      "id": "bm-131",
+      "title": "你用什么ai？",
+      "url": "https://weixin.qq.com/sph/A2DeXZMH2H",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "职场求职"
+      ],
+      "summary": "职场/办公向互动提问：你用什么 AI。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:16.151Z"
+    },
+    {
+      "id": "bm-132",
+      "title": "给大家看个好玩的东西",
+      "url": "https://weixin.qq.com/sph/AoiddBB6sv",
+      "category": "内容创作与运营",
+      "platform": "微信视频号",
+      "tags": [
+        "AI内容创作",
+        "AI应用",
+        "AI工具"
+      ],
+      "summary": "演示跨境电商套图相关的 AI 作图工具。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:15.942Z"
+    },
+    {
+      "id": "bm-133",
+      "title": "视频号「张咋啦Zara」收藏视频",
+      "url": "https://weixin.qq.com/sph/AVy3FYORk5",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [],
+      "summary": "微信视频号「张咋啦Zara」收藏视频，暂缺正文文案，待补充。",
+      "status": "待补充",
+      "createdAt": "2026-12-01T10:51:15.918Z"
+    },
+    {
+      "id": "bm-134",
+      "title": "Claude Cage是一款专为Claude设计的开源防封工具，通过轻量级虚拟机隔离网络、指纹和时区，内置泄漏检测与多账号自动调度，支持全平台与远程操控。",
+      "url": "https://weixin.qq.com/sph/AZC5Ftllj0",
+      "category": "订阅支付与海外账号",
+      "platform": "微信视频号",
+      "tags": [
+        "Claude",
+        "开源",
+        "AI安全与隐私",
+        "AI应用",
+        "AI工具"
+      ],
+      "summary": "介绍开源防封工具 Claude Cage，用轻量虚拟机隔离网络、指纹和时区；仅记录页面介绍，不执行其中方案。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:15.708Z"
+    },
+    {
+      "id": "bm-135",
+      "title": "内心强大到可怕的十种境界",
+      "url": "https://weixin.qq.com/sph/AZP86a7Fpw",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "个人成长",
+        "心理情绪"
+      ],
+      "summary": "讨论内心强大的十种境界，称看得比生命还重的东西会反过来控制你。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:15.575Z"
+    },
+    {
+      "id": "bm-136",
+      "title": "曾一度爆火！腾讯版“龙虾”宣布停运，将于12月24日停止服务，上线至今仅6个月",
+      "url": "https://weixin.qq.com/sph/ACjaHbFrAP",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "社会议题",
+        "AI行业动态"
+      ],
+      "summary": "财经资讯：曾爆火的腾讯版“龙虾”（QClaw）宣布停运，上线仅约 6 个月。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:15.475Z"
+    },
+    {
+      "id": "bm-137",
+      "title": "一个头就能看全前面的词，为什么大模型每一层还要放十几个头？",
+      "url": "https://weixin.qq.com/sph/AGuqhA0gRF",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "大模型",
+        "AI技术原理"
+      ],
+      "summary": "用比喻讲解多头注意力为何每层要放十几个头，涉及分工、因果掩码和归纳头实验。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:15.341Z"
+    },
+    {
+      "id": "bm-138",
+      "title": "如何证明你没有用AI作弊?",
+      "url": "https://weixin.qq.com/sph/A2crb8lbS5",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "AI内容创作",
+        "AI安全与隐私",
+        "AI应用"
+      ],
+      "summary": "讨论如何证明自己没有用 AI 作弊，与另一条同标题视频是不同的分享链接。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:15.260Z"
+    },
+    {
+      "id": "bm-139",
+      "title": "同样花钱用上 Opus 5.5，有的平台给你完整的 Claude Code，有的只是把模型借给你，只能在它自己的工具里用。",
+      "url": "https://weixin.qq.com/sph/ACFkaIBfHR",
+      "category": "订阅支付与海外账号",
+      "platform": "微信视频号",
+      "tags": [
+        "Claude",
+        "Claude Code",
+        "AI编程",
+        "AI应用",
+        "AI工具"
+      ],
+      "summary": "对比多个可用 Opus 5.5 的渠道在价格、门槛，以及能否运行完整 Claude Code 上的差异。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:15.245Z"
+    },
+    {
+      "id": "bm-140",
+      "title": "你们平时最常用什么ai???",
+      "url": "https://weixin.qq.com/sph/AbN0WNteo1",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "AI应用",
+        "AI工具"
+      ],
+      "summary": "互动提问：平时最常用什么 AI 工具。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:15.166Z"
+    },
+    {
+      "id": "bm-141",
+      "title": "恭喜深圳AI产品经理五期毕业啦！",
+      "url": "https://weixin.qq.com/sph/AAYbDo3pK5",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "AI产品经理",
+        "个人成长"
+      ],
+      "summary": "且曼成长圈祝贺深圳 AI 产品经理五期毕业。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:15.028Z"
+    },
+    {
+      "id": "bm-142",
+      "title": "“人命关天先看广告？”女子报警上传火情视频 开屏广告挡住紧急操作",
+      "url": "https://weixin.qq.com/sph/AullIO7xrG",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [
+        "社会议题"
+      ],
+      "summary": "新闻：女子报警上传火情视频时被开屏广告挡住紧急操作，耽误近一分钟。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:14.935Z"
+    },
+    {
+      "id": "bm-143",
+      "title": "一个界面管多个 AI Agent，Herdr 桌面版值得用吗？",
+      "url": "https://www.bilibili.com/video/BV1k2WU6BEk7",
+      "category": "AI编程与开发工具",
+      "platform": "B站",
+      "tags": [
+        "Herdr",
+        "AI Agent",
+        "商业经营",
+        "AI应用"
+      ],
+      "summary": "B站视频：讨论用一个界面管理多个 AI Agent，以及 Herdr 桌面版是否值得用（据标题整理）。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:14.706Z"
+    },
+    {
+      "id": "bm-144",
+      "title": "企业做AI转型，为什么不能按“一个Agent多少钱”来采购？",
+      "url": "https://weixin.qq.com/sph/A2WeTbuvO1",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "Agent",
+        "API",
+        "AI安全与隐私",
+        "商业经营",
+        "经济理财",
+        "AI应用",
+        "AI行业动态"
+      ],
+      "summary": "讨论企业采购 Agent 不能只按“一个 Agent 多少钱”算，成本取决于数据、接口、权限与风险。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:14.697Z"
+    },
+    {
+      "id": "bm-145",
+      "title": "高温天气容易暴躁，等电位取销脱瓶来了",
+      "url": "https://weixin.qq.com/sph/A9nasuSUDu",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [
+        "技术学习"
+      ],
+      "summary": "带电作业演示视频，并提示危险动作请勿模仿。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:14.476Z"
+    },
+    {
+      "id": "bm-146",
+      "title": "防坑十条：嘴严、手紧、心硬、腿慢。做到四条，人生少一半麻烦。",
+      "url": "https://weixin.qq.com/sph/ACruc1UGHg",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "人际关系"
+      ],
+      "summary": "人际关系防坑建议：嘴严、手紧、心硬、腿慢，人生少一半麻烦。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:14.465Z"
+    },
+    {
+      "id": "bm-147",
+      "title": "这个世界上最厉害的，从来不是金钱和权力，而是认知与思维方式。",
+      "url": "https://weixin.qq.com/sph/ARZqJFhPYl",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "个人成长"
+      ],
+      "summary": "强调认知与思维方式比金钱和权力更重要。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:14.247Z"
+    },
+    {
+      "id": "bm-148",
+      "title": "老人想用手机拍鱼灯，却被连环广告和弹窗困住。",
+      "url": "https://weixin.qq.com/sph/AQ5EFt5Ykr",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [
+        "社会议题",
+        "生活方式",
+        "数码硬件"
+      ],
+      "summary": "社会民生短视频：老人想用手机拍鱼灯，却被连环广告和弹窗困住。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:14.135Z"
+    },
+    {
+      "id": "bm-149",
+      "title": "赛博三大悖论",
+      "url": "https://weixin.qq.com/sph/AhGAqywcwq",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "Claude"
+      ],
+      "summary": "短视频“赛博三大悖论”，提到 360、Claude、QQ 等。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:14.018Z"
+    },
+    {
+      "id": "bm-150",
+      "title": "Kimi Hosted Agents 正式发布：Harness as a Service",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzcwMjM3ODEzOA==&mid=2247487927&idx=1&sn=6a811d29568ba749ef866f908d1b8d1c",
+      "category": "AI智能体与应用",
+      "platform": "公众号",
+      "tags": [
+        "Kimi",
+        "Agent",
+        "AI技术原理",
+        "AI行业动态"
+      ],
+      "summary": "公众号《Kimi Hosted Agents 正式发布：Harness as a Service》，页面需验证未读到正文，待补充。",
+      "status": "待补充",
+      "createdAt": "2026-12-01T10:51:13.903Z"
+    },
+    {
+      "id": "bm-151",
+      "title": "【AI大模型】100个大模型关键词，只有百分之一的人都听说过，你知道几个？",
+      "url": "https://weixin.qq.com/sph/ATiyhtnd5s",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "Agent",
+        "大模型",
+        "技术学习",
+        "AI技术原理",
+        "学习方法"
+      ],
+      "summary": "科普盘点大模型、LLM、Agent、微调等常见关键词。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:13.789Z"
+    },
+    {
+      "id": "bm-152",
+      "title": "待补标题 · 视频号「CF晨月」",
+      "url": "https://weixin.qq.com/sph/AiytiFSoLo",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [],
+      "summary": "微信视频号「CF晨月」收藏视频，暂缺正文文案，待补充。",
+      "status": "待补充",
+      "createdAt": "2026-12-01T10:51:13.669Z"
+    },
+    {
+      "id": "bm-153",
+      "title": "不起眼的功能 换取上亿元收益",
+      "url": "https://weixin.qq.com/sph/AFZc8lF6dY",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "经济理财"
+      ],
+      "summary": "节目片段，讨论 Cycloramic 等不起眼的功能如何换来上亿元收益。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:13.563Z"
+    },
+    {
+      "id": "bm-154",
+      "title": "老伙子们昨晚聚餐，在饭桌上给大家谈谈，推荐算法，怎么让你感觉在窃听你的喜好，又是怎么让你刷的停不下来的。",
+      "url": "https://weixin.qq.com/sph/AoJxngrf6S",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "技术学习",
+        "生活方式",
+        "推荐算法"
+      ],
+      "summary": "饭桌聊天形式讲解推荐算法如何让人觉得被窃听喜好、并让人刷个不停。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:13.436Z"
+    },
+    {
+      "id": "bm-155",
+      "title": "克制已成DeepSeek顶级战略，“理想主义”梁文锋到底有多理性？",
+      "url": "https://weixin.qq.com/sph/A598F8n8Hd",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "大模型",
+        "AI行业动态"
+      ],
+      "summary": "财经视角讨论 DeepSeek 的克制战略与梁文锋理性的一面。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:13.334Z"
+    },
+    {
+      "id": "bm-156",
+      "title": "执行力差不是因为懒，而是认知太低了",
+      "url": "https://weixin.qq.com/sph/A4x81MjsQV",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "个人成长"
+      ],
+      "summary": "讨论执行力差不是因为懒，而是认知太低，强调知行合一。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:13.204Z"
+    },
+    {
+      "id": "bm-157",
+      "title": "Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露",
+      "url": "https://github.com/Lee-xeo/Claude-Cage",
+      "category": "订阅支付与海外账号",
+      "platform": "网页",
+      "tags": [
+        "Claude",
+        "开源",
+        "AI安全与隐私",
+        "编程开发",
+        "网络基础",
+        "AI工具"
+      ],
+      "summary": "GitHub 项目 Cage，为 Claude 特化的轻量虚拟机，用于隔离网络泄露，支持多平台、多账号与远程部署。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:13.105Z"
+    },
+    {
+      "id": "bm-158",
+      "title": "大模型的思考等级，真的越高越好吗",
+      "url": "https://weixin.qq.com/sph/AKpPODjPTi",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "大模型",
+        "学习方法"
+      ],
+      "summary": "科普讨论大模型的思考等级是否越高越好。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:12.962Z"
+    },
+    {
+      "id": "bm-159",
+      "title": "这个“一人剧组”拿下飞书AI先锋未来人才大赛总决赛金奖！",
+      "url": "https://weixin.qq.com/sph/App9TDcvGe",
+      "category": "内容创作与运营",
+      "platform": "微信视频号",
+      "tags": [
+        "AI内容创作",
+        "娱乐影视",
+        "AI行业动态"
+      ],
+      "summary": "飞书介绍三个理科生用飞书和豆包组成“AI 剧组”，跑出 AI 短剧六步流水线并获大赛金奖。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:11.953Z"
+    },
+    {
+      "id": "bm-160",
+      "title": "马斯克回应中国版“猛禽3”",
+      "url": "https://weixin.qq.com/sph/A97b6hFbKU",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [
+        "社会议题"
+      ],
+      "summary": "重发马斯克回应中国版“猛禽3”的内容，注明仅供娱乐。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:11.730Z"
+    },
+    {
+      "id": "bm-161",
+      "title": "AI时代的国之重器，超节点决胜算力",
+      "url": "https://weixin.qq.com/sph/A5yhmXvGwZ",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "大模型",
+        "AI技术原理",
+        "AI硬件与机器人"
+      ],
+      "summary": "央视网介绍“超节点”作为 AI 时代算力基建，讨论大模型算力需求与国产突围。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:11.618Z"
+    },
+    {
+      "id": "bm-162",
+      "title": "父母眼中的好日子",
+      "url": "https://weixin.qq.com/sph/ASMlJYbNoW",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [
+        "娱乐影视"
+      ],
+      "summary": "chiikawa 小剧场向短视频“父母眼中的好日子”。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:11.498Z"
+    },
+    {
+      "id": "bm-163",
+      "title": "SSSAiCode — Independent AI Gateway for Developers",
+      "url": "https://www.sssaicode.com/models",
+      "category": "AI编程与开发工具",
+      "platform": "网页",
+      "tags": [
+        "API",
+        "大模型",
+        "编程开发",
+        "经济理财",
+        "AI工具"
+      ],
+      "summary": "SSSAiCode 模型中心页面，可浏览可用 AI 模型与定价，面向开发者的独立 AI 网关。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:11.386Z"
+    },
+    {
+      "id": "bm-164",
+      "title": "你开始变强的征兆",
+      "url": "https://weixin.qq.com/sph/AYFToKaiap",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "个人成长"
+      ],
+      "summary": "面向女性的自我提升短视频，讲“你开始变强的征兆”。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:11.266Z"
+    },
+    {
+      "id": "bm-165",
+      "title": "待补标题 · 视频号「金金的零食铺」",
+      "url": "https://weixin.qq.com/sph/A6P36UkvA9",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [],
+      "summary": "微信视频号「金金的零食铺」收藏视频，暂缺正文文案，待补充。",
+      "status": "待补充",
+      "createdAt": "2026-12-01T10:51:11.157Z"
+    },
+    {
+      "id": "bm-166",
+      "title": "待补标题 · 视频号「一晗说」",
+      "url": "https://weixin.qq.com/sph/ABmB6jdR7d",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [],
+      "summary": "微信视频号「一晗说」收藏视频，暂缺正文文案，待补充。",
+      "status": "待补充",
+      "createdAt": "2026-12-01T10:51:11.033Z"
+    },
+    {
+      "id": "bm-167",
+      "title": "藏多于显是气质，求大于得是焦虑",
+      "url": "https://weixin.qq.com/sph/Ac2cWC0NS0",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "心理情绪"
+      ],
+      "summary": "短视频文案“藏多于显是气质，求大于得是焦虑”。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:10.917Z"
+    },
+    {
+      "id": "bm-168",
+      "title": "待补标题 · 视频号「TIMEY520」",
+      "url": "https://weixin.qq.com/sph/A67Lsg9NKj",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [],
+      "summary": "微信视频号「TIMEY520」收藏视频，暂缺正文文案，待补充。",
+      "status": "待补充",
+      "createdAt": "2026-12-01T10:51:10.800Z"
+    },
+    {
+      "id": "bm-169",
+      "title": "《拒绝废话》纯享版第十五版",
+      "url": "https://weixin.qq.com/sph/AAF6blr0hv",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [],
+      "summary": "《拒绝废话》系列纯享版第十五版，偏冷知识口播。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:10.670Z"
+    },
+    {
+      "id": "bm-170",
+      "title": "AI 产品经理技术能力指南：从 GPU 到 Agent（附学习指南）",
+      "url": "https://x.com/runmaotui/status/2120454874156749026",
+      "category": "商业职场与变现",
+      "platform": "X",
+      "tags": [
+        "AI产品经理",
+        "技术学习",
+        "AI Agent",
+        "教程",
+        "AI技术原理",
+        "职场求职",
+        "学习方法",
+        "数码硬件"
+      ],
+      "summary": "AI 产品经理技术能力指南，梳理算力、训练、模型、推理、应用智能体五层技术栈及学习路径。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:10.569Z"
+    },
+    {
+      "id": "bm-171",
+      "title": "粉丝问了很久：我每天的视频是怎么被 AI 做出来的。七步全公开——选题、撰稿、配音、数字人、封面信息图、合成、发布。",
+      "url": "https://weixin.qq.com/sph/AmHfdwe0yd",
+      "category": "内容创作与运营",
+      "platform": "微信视频号",
+      "tags": [
+        "AI内容创作",
+        "AI应用",
+        "视频剪辑",
+        "教程"
+      ],
+      "summary": "公开用 AI 做视频的七步流程：选题、撰稿、配音、数字人、封面信息图、合成与发布。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:10.442Z"
+    },
+    {
+      "id": "bm-172",
+      "title": "Muse 上手保姆级教程：从登录到完成第一个任务",
+      "url": "https://x.com/0xlangeai/status/2103300004966478284",
+      "category": "AI智能体与应用",
+      "platform": "X",
+      "tags": [
+        "Muse",
+        "AI Agent",
+        "教程",
+        "AI安全与隐私",
+        "学习方法",
+        "AI工具"
+      ],
+      "summary": "Muse 上手保姆级教程：从登录、权限与审批设置开始，练习交付任务，再介绍 Memory、邮箱连接和电脑接入。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:10.335Z"
+    },
+    {
+      "id": "bm-173",
+      "title": "magpie：Claude Code、Codex、Gemini CLI 的模型一处切换",
+      "url": "https://usemagpie.ai/zh",
+      "category": "AI编程与开发工具",
+      "platform": "网页",
+      "tags": [
+        "Agent",
+        "Claude",
+        "API",
+        "Claude Code",
+        "大模型",
+        "终端",
+        "AI编程",
+        "编程开发",
+        "AI工具",
+        "软件工具"
+      ],
+      "summary": "magpie 是本地网关，可在 Claude Code、Codex、Gemini CLI 之间统一切换不同厂商模型并做协议转换。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:10.196Z"
+    },
+    {
+      "id": "bm-174",
+      "title": "不想打字？对AI说句悄悄话",
+      "url": "https://weixin.qq.com/sph/AB0SyONZRV",
+      "category": "AI智能体与应用",
+      "platform": "微信视频号",
+      "tags": [
+        "AI应用"
+      ],
+      "summary": "介绍语音交互产品 Relay，强调按住靠近说话来表达意图，而不只是把话转成文字。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:10.106Z"
+    },
+    {
+      "id": "bm-175",
+      "title": "AgentKey 让 Codex 接入多平台公开数据，可用于拉 B 站 AI 区近 7 天 Top20、按标题钩子分类，也能看 X 竞品账号近 3 天互动和高赞…",
+      "url": "https://weixin.qq.com/sph/Aqd50hIbn9",
+      "category": "内容创作与运营",
+      "platform": "微信视频号",
+      "tags": [
+        "Agent",
+        "社交媒体运营",
+        "AI编程",
+        "AI工具"
+      ],
+      "summary": "介绍 AgentKey 为 Codex 接入多平台公开数据，可用于选题调研与竞品账号监控。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:09.966Z"
+    },
+    {
+      "id": "bm-176",
+      "title": "长上下文之后，Agent 往哪走？TiDB AI 产品负责人李粒与 Kimi 研发工程师、开发者关系负责人唐飞虎（岛岛）面对面，展开了一场关于 Agent 现在…",
+      "url": "https://weixin.qq.com/sph/AUzz3HZ9C9",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "Agent",
+        "Kimi",
+        "AI技术原理",
+        "编程开发",
+        "AI行业动态"
+      ],
+      "summary": "TiDB 与 Kimi 工程师对谈：长上下文之后 Agent 往哪走，涉及 Harness、本地与云端 Agent 基础设施。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:09.863Z"
+    },
+    {
+      "id": "bm-177",
+      "title": "印尼海外实体visa卡 免kyc 5x 20x 账号",
+      "url": "https://weixin.qq.com/sph/AFriJyeYFo",
+      "category": "订阅支付与海外账号",
+      "platform": "微信视频号",
+      "tags": [
+        "经济理财"
+      ],
+      "summary": "视频文案涉及印尼海外实体 Visa 卡、免 KYC 账号等信息；仅记录标题，不转述办理建议。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:09.740Z"
+    },
+    {
+      "id": "bm-178",
+      "title": "《资治通鉴》成事七律·第一律：稳",
+      "url": "https://weixin.qq.com/sph/A9mJsO89IE",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "国学哲学",
+        "学习方法"
+      ],
+      "summary": "《资治通鉴》成事七律之“稳”：稳不是慢或不动，而是看清、算清后再行动。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:09.722Z"
+    },
+    {
+      "id": "bm-179",
+      "title": "没有正反馈，如何做到执行力拉满？",
+      "url": "https://weixin.qq.com/sph/AcJCKAJZa0",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "个人成长"
+      ],
+      "summary": "讨论真正有价值的事回报周期长，如何在缺少正反馈时保持执行力。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:09.622Z"
+    },
+    {
+      "id": "bm-180",
+      "title": "一条视频带你彻底解码Agent的底层逻辑",
+      "url": "https://weixin.qq.com/sph/AOAqcTCtmB",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "Agent"
+      ],
+      "summary": "一条视频讲解 AI Agent 的底层逻辑。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:09.621Z"
+    },
+    {
+      "id": "bm-181",
+      "title": "DeepSeek想造AI超级工厂，但99%的人不配用它！｜DeepSeek Harness深度拆解",
+      "url": "https://weixin.qq.com/sph/AlfYTY7RRs",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "大模型",
+        "AI技术原理",
+        "学习方法",
+        "AI应用"
+      ],
+      "summary": "深度拆解 DeepSeek Harness，讨论其“AI 超级工厂”定位与使用门槛。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:09.507Z"
+    },
+    {
+      "id": "bm-182",
+      "title": "Login - PinAI API",
+      "url": "https://app.pinaic.com/dashboard",
+      "category": "AI编程与开发工具",
+      "platform": "网页",
+      "tags": [
+        "API",
+        "大模型",
+        "AI工具"
+      ],
+      "summary": "PinAI API 登录页，导出中注明为“主”常用入口；页面无更多公开简介，待补充。",
+      "status": "待补充",
+      "createdAt": "2026-12-01T10:51:09.389Z"
+    },
+    {
+      "id": "bm-183",
+      "title": "待补标题 · 视频号「张咋啦Zara」",
+      "url": "https://weixin.qq.com/sph/AE6Xcbf4Kp",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [],
+      "summary": "微信视频号「张咋啦Zara」收藏视频，暂缺正文文案，待补充。",
+      "status": "待补充",
+      "createdAt": "2026-12-01T10:51:09.275Z"
+    },
+    {
+      "id": "bm-184",
+      "title": "学会这套PUA，让AI替你打工",
+      "url": "https://weixin.qq.com/sph/AuLCfvctmd",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "职场求职"
+      ],
+      "summary": "讨论如何向 AI 下指令、让 AI 替你打工以提高效率。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:09.157Z"
+    },
+    {
+      "id": "bm-185",
+      "title": "近日江西，盲人操作手机不断弹出广告，老人看不到只能一遍遍点击，却始终找不到自己需要的页面，网友怒斥：给盲人模式推广告太过分了。",
+      "url": "https://weixin.qq.com/sph/AIbe4Gdxad",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [
+        "社会议题",
+        "数码硬件"
+      ],
+      "summary": "南昌晚报：盲人模式下仍弹出广告，老人难以找到所需页面。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:09.042Z"
+    },
+    {
+      "id": "bm-186",
+      "title": "哥们我们有代沟了",
+      "url": "https://weixin.qq.com/sph/ALP3db1x0Z",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "娱乐影视"
+      ],
+      "summary": "AI 资讯向短视频，调侃与人工智能相关的代沟。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:08.921Z"
+    },
+    {
+      "id": "bm-187",
+      "title": "github爆火：高性价人生指南",
+      "url": "https://weixin.qq.com/sph/AZ99vwgp3z",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "教程",
+        "学习方法"
+      ],
+      "summary": "介绍 GitHub 上一个被称为“高性价人生指南”的热门项目。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:08.810Z"
+    },
+    {
+      "id": "bm-188",
+      "title": "世上本无事，庸人自扰之",
+      "url": "https://weixin.qq.com/sph/AoVz94Zmk8",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "国学哲学"
+      ],
+      "summary": "道家/国学主题短视频：“世上本无事，庸人自扰之”。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:08.687Z"
+    },
+    {
+      "id": "bm-189",
+      "title": "人太容易成为当下的囚徒。",
+      "url": "https://weixin.qq.com/sph/AQkICt4XSk",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "个人成长"
+      ],
+      "summary": "对比 AI 与人的“上下文”都很短，主张写成记录、做超长期主义的人。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:08.575Z"
+    },
+    {
+      "id": "bm-190",
+      "title": "100 个提升审美的设计网站大赏",
+      "url": "https://x.com/EianLu/status/2121219503988113557",
+      "category": "内容创作与运营",
+      "platform": "X",
+      "tags": [
+        "设计网站",
+        "审美",
+        "UI设计",
+        "编程开发",
+        "设计审美"
+      ],
+      "summary": "长文按九类整理 100 个提升审美的设计参考网站，涵盖 UI、网页、3D、字体配色等。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:08.454Z"
+    },
+    {
+      "id": "bm-191",
+      "title": "有质量，有质保，有售后，有发票",
+      "url": "https://weixin.qq.com/sph/AWEiJ5ZVyc",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "Claude",
+        "大模型",
+        "娱乐影视"
+      ],
+      "summary": "短视频文案强调质量、质保、售后与发票，并提到 GPT、Claude、Grok。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:08.338Z"
+    },
+    {
+      "id": "bm-192",
+      "title": "Yazi: 比任何GUI文件管理器更快的终端文件管理神器",
+      "url": "https://www.bilibili.com/video/BV1DzANeaEX4",
+      "category": "AI编程与开发工具",
+      "platform": "B站",
+      "tags": [
+        "Yazi",
+        "终端",
+        "文件管理",
+        "商业经营",
+        "软件工具"
+      ],
+      "summary": "B站介绍终端文件管理器 Yazi，比图形界面更快，支持图片预览、插件主题和批量重命名（据简介整理）。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:08.189Z"
+    },
+    {
+      "id": "bm-193",
+      "title": "什么是政治成熟（决定你能走多远）",
+      "url": "https://weixin.qq.com/sph/Ax77QlQNRj",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "个人成长"
+      ],
+      "summary": "讨论“政治成熟”及其决定一个人能走多远。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:08.004Z"
+    },
+    {
+      "id": "bm-194",
+      "title": "通过 Skill 将微信消息接入 Grok Bot（正文概括）",
+      "url": "https://x.com/HeLi8866/status/2121527309589172684",
+      "category": "AI智能体与应用",
+      "platform": "X",
+      "tags": [
+        "Grok Bot",
+        "微信接入",
+        "AI应用",
+        "AI工具"
+      ],
+      "summary": "分享通过电脑安装 Skill、开启完全磁盘访问权限，把微信重要消息与待办推送到 Grok Bot 的方案；未核验安全性。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:07.824Z"
+    },
+    {
+      "id": "bm-195",
+      "title": "当大厂程序员跳槽到了小厂…",
+      "url": "https://weixin.qq.com/sph/ATz5XG0NBh",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "编程开发",
+        "职场求职",
+        "娱乐影视"
+      ],
+      "summary": "程序员吐槽短视频：大厂程序员跳槽到小厂后的日常反差。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:07.688Z"
+    },
+    {
+      "id": "bm-196",
+      "title": "Claude防封号终极指南，Claude电脑环境怎么设置？",
+      "url": "https://weixin.qq.com/sph/AZDTaKvEDw",
+      "category": "订阅支付与海外账号",
+      "platform": "微信视频号",
+      "tags": [
+        "Claude",
+        "教程",
+        "AI安全与隐私",
+        "学习方法"
+      ],
+      "summary": "Claude 防封号指南，讲 Claude 电脑环境怎么设置；仅记录公开文案，不执行其中配置建议。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:07.542Z"
+    },
+    {
+      "id": "bm-197",
+      "title": "人工智能走过的最大一段弯路，就是人类曾傲慢地以为，可以把世间万物的规律写成“说明书”塞给电脑。",
+      "url": "https://weixin.qq.com/sph/AgpJrMdBpB",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "AI技术原理"
+      ],
+      "summary": "回顾从感知机到反向传播的 AI 发展，强调把“犯错与追责”的机制交给机器。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:07.381Z"
+    },
+    {
+      "id": "bm-198",
+      "title": "Coze 下线 AI工作流时代结束了....",
+      "url": "https://weixin.qq.com/sph/ALbSlSp7zR",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "AI应用",
+        "AI行业动态"
+      ],
+      "summary": "评论 Coze 下线，并讨论 AI 工作流时代是否就此结束。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:07.292Z"
+    },
+    {
+      "id": "bm-199",
+      "title": "看同事发来的AI文档，正在成为一种新的工伤？",
+      "url": "https://weixin.qq.com/sph/AmtP2sHjh6",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "职场求职"
+      ],
+      "summary": "虎嗅讨论职场中阅读同事用 AI 生成的文档正在成为一种新负担。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:05.216Z"
+    },
+    {
+      "id": "bm-200",
+      "title": "成年人世界里的3条人性铁律",
+      "url": "https://weixin.qq.com/sph/AEYYlbsD9n",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "人际关系"
+      ],
+      "summary": "成年人的 3 条人性铁律：向上不显松弛、同层不显努力、向下不显优越。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:05.115Z"
+    },
+    {
+      "id": "bm-201",
+      "title": "Claude Code团队都在使用的终端软件Ghostty",
+      "url": "https://www.bilibili.com/video/BV1EScBz4EmL",
+      "category": "AI编程与开发工具",
+      "platform": "B站",
+      "tags": [
+        "Ghostty",
+        "终端",
+        "Claude Code",
+        "Claude",
+        "Yazi",
+        "AI编程",
+        "AI应用",
+        "AI工具",
+        "软件工具"
+      ],
+      "summary": "B站介绍终端软件 Ghostty（称 Claude Code 团队在用），配置简单、可分屏同时用 Claude Code 和 Yazi。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:04.987Z"
+    },
+    {
+      "id": "bm-202",
+      "title": "Personal Agent这个“伪需求”，大厂到底在抢什么",
+      "url": "https://weixin.qq.com/sph/AZ6CPVCunn",
+      "category": "AI智能体与应用",
+      "platform": "微信视频号",
+      "tags": [
+        "Agent",
+        "Muse",
+        "Grok Bot"
+      ],
+      "summary": "讨论 Personal Agent 是否是“伪需求”，以及大厂在 Muse、Grok Bot 等方向上在抢什么。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:04.883Z"
+    },
+    {
+      "id": "bm-203",
+      "title": "【浙大学长的学习心法（一四五）】感觉已经失去正常的学习能力了怎么办？",
+      "url": "https://weixin.qq.com/sph/AMFsTQ37Md",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "个人成长",
+        "学习方法"
+      ],
+      "summary": "浙大学长学习心法系列：感觉已经失去正常的学习能力了怎么办。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:04.757Z"
+    },
+    {
+      "id": "bm-204",
+      "title": "产品经理突然甩过来一个[localhost](http://localhost)链接，让我开发上线",
+      "url": "https://weixin.qq.com/sph/A8zQj5hYxq",
+      "category": "AI编程与开发工具",
+      "platform": "微信视频号",
+      "tags": [
+        "AI产品经理",
+        "编程开发",
+        "网络基础",
+        "娱乐影视"
+      ],
+      "summary": "程序员吐槽短视频：产品经理直接扔来 [localhost](http://localhost) 链接并要求开发上线。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:04.527Z"
+    },
+    {
+      "id": "bm-205",
+      "title": "6 Grok Bots Do the Work, You Just Say Yes: The \\$30 Social Media Team",
+      "url": "https://x.com/s4yonnara/status/2119777956423700863",
+      "category": "内容创作与运营",
+      "platform": "X",
+      "tags": [
+        "Grok Bot",
+        "社交媒体运营",
+        "多智能体"
+      ],
+      "summary": "长文介绍由经理、选题、写作、设计、排期、分析六个 Grok Bot 分工的社交媒体团队，含人工审批与用量控制。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:04.424Z"
+    },
+    {
+      "id": "bm-206",
+      "title": "2023年平常的一天，我打开了一个叫ChatGPT的网站，第一次遇到这种交互形式，不亚于当年苹果发布带来的震撼。",
+      "url": "https://weixin.qq.com/sph/AyUoCBT7TR",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "大模型",
+        "AI应用"
+      ],
+      "summary": "回忆 2023 年第一次使用 ChatGPT 的震撼经历，并邀请分享自己第一次用 AI 的时间。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:04.297Z"
+    },
+    {
+      "id": "bm-207",
+      "title": "优秀的本质是什么",
+      "url": "https://weixin.qq.com/sph/ACEOBKns9x",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "人际关系"
+      ],
+      "summary": "亲子教育短视频，讨论优秀的本质与如何引导孩子。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:04.192Z"
+    },
+    {
+      "id": "bm-208",
+      "title": "大模型微调参数更新机制：用4组动态图对照全参数微调（Full FT）、软提示（Prompt）、适配器（Adapter）、低秩适配（LoRA）。",
+      "url": "https://weixin.qq.com/sph/AzTmSPLrzq",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "大模型",
+        "技术学习",
+        "AI技术原理",
+        "学习方法",
+        "推荐算法"
+      ],
+      "summary": "用动态图对照全参数微调、软提示、适配器和 LoRA 四种微调机制的信息流与计算步骤。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:04.063Z"
+    },
+    {
+      "id": "bm-209",
+      "title": "待补标题 · 视频号「胡萝北小叭」",
+      "url": "https://weixin.qq.com/sph/AXcZbayHOY",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [],
+      "summary": "微信视频号「胡萝北小叭」收藏视频，暂缺正文文案，待补充。",
+      "status": "待补充",
+      "createdAt": "2026-12-01T10:51:03.959Z"
+    },
+    {
+      "id": "bm-210",
+      "title": "ai果然很难代替人类啊.",
+      "url": "https://weixin.qq.com/sph/AOOthd6TgY",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [
+        "娱乐影视",
+        "AI应用"
+      ],
+      "summary": "搞笑短视频，用果蝇桌面宠物等离谱场景调侃 AI 难以代替人类。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:03.930Z"
+    },
+    {
+      "id": "bm-211",
+      "title": "你说git反人类？我说那是天才的设计！",
+      "url": "https://weixin.qq.com/sph/AWMqysyvfz",
+      "category": "AI编程与开发工具",
+      "platform": "微信视频号",
+      "tags": [
+        "AI编程",
+        "编程开发",
+        "学习方法",
+        "软件工具"
+      ],
+      "summary": "科普 Git 的设计思路，回应“Git 反人类”的说法，面向程序员与 vibe coding 场景。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:03.833Z"
+    },
+    {
+      "id": "bm-212",
+      "title": "待补标题 · 视频号「云云的智能生活」",
+      "url": "https://weixin.qq.com/sph/AbU5oHKfM8",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [],
+      "summary": "微信视频号「云云的智能生活」收藏视频，公开页面返回 404，暂缺正文文案，待补充。",
+      "status": "待补充",
+      "createdAt": "2026-12-01T10:51:03.728Z"
+    },
+    {
+      "id": "bm-213",
+      "title": "把所有 AI Agent，都塞进了 Mac 刘海",
+      "url": "https://weixin.qq.com/sph/AduJVg8k02",
+      "category": "AI编程与开发工具",
+      "platform": "微信视频号",
+      "tags": [
+        "Claude",
+        "Agent",
+        "Claude Code",
+        "AI编程",
+        "数码硬件"
+      ],
+      "summary": "Mac 应用把 Claude Code、Codex、Cursor 等多个 AI Agent 集中到刘海区域，完成或待审批时即时提醒。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:03.703Z"
+    },
+    {
+      "id": "bm-214",
+      "title": "待补标题 · 视频号「阿甘探AI」",
+      "url": "https://weixin.qq.com/sph/A2Lyhu09iT",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [],
+      "summary": "微信视频号「阿甘探AI」收藏视频，暂缺正文文案，待补充。",
+      "status": "待补充",
+      "createdAt": "2026-12-01T10:51:03.602Z"
+    },
+    {
+      "id": "bm-215",
+      "title": "待补标题 · 视频号「待业总裁方女士」",
+      "url": "https://weixin.qq.com/sph/AjfSdFV58n",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [],
+      "summary": "微信视频号「待业总裁方女士」收藏视频，暂缺正文文案，待补充。",
+      "status": "待补充",
+      "createdAt": "2026-12-01T10:51:03.496Z"
+    },
+    {
+      "id": "bm-216",
+      "title": "同样的活，凭什么有人干不累。庄子说：因为你一直在砍。",
+      "url": "https://weixin.qq.com/sph/Ao3nKWKTCo",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "国学哲学"
+      ],
+      "summary": "借《庄子》庖丁解牛，讨论方法与用力过猛的差别。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:03.472Z"
+    },
+    {
+      "id": "bm-217",
+      "title": "一句话进 Transformer，都发生了什么？把“手机没电了，赶紧拿去”交给千问，它接的是“充电”。",
+      "url": "https://weixin.qq.com/sph/AikwlGo7bc",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "大模型",
+        "技术学习",
+        "AI技术原理",
+        "数码硬件"
+      ],
+      "summary": "跟随一句话从分词到输出，解释 Transformer 各模块做了什么。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:03.401Z"
+    },
+    {
+      "id": "bm-218",
+      "title": "网站不就是HTML吗，为什么需要服务器？",
+      "url": "https://weixin.qq.com/sph/A1G7AHwOnM",
+      "category": "AI编程与开发工具",
+      "platform": "微信视频号",
+      "tags": [
+        "技术学习",
+        "网络基础",
+        "学习方法"
+      ],
+      "summary": "计算机网络科普：解释网站不只是 HTML，为什么还需要服务器。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:03.369Z"
+    },
+    {
+      "id": "bm-219",
+      "title": "47岁货车司机捡破烂买token：曾自费用AI给当地公安做反诈宣传，项目已线上运行近3年。",
+      "url": "https://weixin.qq.com/sph/AZ6KfLz1Gb",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "视频剪辑",
+        "AI内容创作",
+        "AI安全与隐私",
+        "经济理财",
+        "社会议题",
+        "AI应用"
+      ],
+      "summary": "九派新闻：47 岁货车司机自学 AI，用 AI 做反诈宣传并研究自动剪视频。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:03.267Z"
+    },
+    {
+      "id": "bm-220",
+      "title": "Karpathy 说的 AI 鸿沟 到底有多大？",
+      "url": "https://weixin.qq.com/sph/AITHukzM0G",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "Agent"
+      ],
+      "summary": "沿着 Karpathy 描述的 AI 漏斗，讨论从随手问答到把项目交给 Agent 的差距出在哪里。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:03.216Z"
+    },
+    {
+      "id": "bm-221",
+      "title": "待补标题 · 视频号「肉包子来咯」",
+      "url": "https://weixin.qq.com/sph/AwT2J2ZCbT",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [],
+      "summary": "微信视频号「肉包子来咯」收藏视频，暂缺正文文案，待补充。",
+      "status": "待补充",
+      "createdAt": "2026-12-01T10:51:03.171Z"
+    },
+    {
+      "id": "bm-222",
+      "title": "Alma 新设计的简短评价（正文概括）",
+      "url": "https://x.com/kevinzhow/status/2121429266105881037",
+      "category": "内容创作与运营",
+      "platform": "X",
+      "tags": [
+        "Alma",
+        "UI设计",
+        "设计审美"
+      ],
+      "summary": "作者简短表示喜欢 Alma 的新设计，正文未展开具体设计细节。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:03.132Z"
+    },
+    {
+      "id": "bm-223",
+      "title": "“人家用Ai一天就做完了”",
+      "url": "https://weixin.qq.com/sph/AZUB4HcEhp",
+      "category": "AI编程与开发工具",
+      "platform": "微信视频号",
+      "tags": [
+        "AI内容创作",
+        "编程开发",
+        "娱乐影视",
+        "AI应用"
+      ],
+      "summary": "程序员日常吐槽，围绕“人家用 AI 一天就做完了”的说法。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:03.033Z"
+    },
+    {
+      "id": "bm-224",
+      "title": "你解释的越多，气场越薄 专注到极致，沉默就是答案！",
+      "url": "https://weixin.qq.com/sph/AflRJ8VWe2",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "心理情绪"
+      ],
+      "summary": "心理学短视频：解释越多气场越薄，专注到极致时沉默就是答案。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:02.988Z"
+    },
+    {
+      "id": "bm-225",
+      "title": "智驾是如何看视频的？1 秒看 36 帧,眼睛早够快了,难的是判断:20 亿个 token 算成 2 个数、抄老司机作业会抄反因果、没见过的就不会。",
+      "url": "https://weixin.qq.com/sph/APFrHUHEvl",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "AI技术原理",
+        "AI硬件与机器人"
+      ],
+      "summary": "用自动驾驶感知作比，解释模型看视频时“难的是判断”。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:02.941Z"
+    },
+    {
+      "id": "bm-226",
+      "title": "待补标题 · 视频号「简-为」",
+      "url": "https://weixin.qq.com/sph/A6gvn9MnAo",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [],
+      "summary": "微信视频号「简-为」收藏视频，暂缺正文文案，待补充。",
+      "status": "待补充",
+      "createdAt": "2026-12-01T10:51:02.761Z"
+    },
+    {
+      "id": "bm-227",
+      "title": "给它加上屏幕后，我好像玩大了…",
+      "url": "https://weixin.qq.com/sph/ALfRjSu4mY",
+      "category": "数码设备与网络",
+      "platform": "微信视频号",
+      "tags": [
+        "数码硬件"
+      ],
+      "summary": "产品测评：fuzzi wink 加上屏幕和表情，并调用手机摄像头、麦克风探索更多互动玩法。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:02.709Z"
+    },
+    {
+      "id": "bm-228",
+      "title": "VLOG｜出版社签约 普通人到底要学什么AI？要用什么AI？",
+      "url": "https://weixin.qq.com/sph/A913wASivH",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "娱乐影视"
+      ],
+      "summary": "出版社签约相关 Vlog，讨论普通人到底要学什么 AI、用什么 AI。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:02.517Z"
+    },
+    {
+      "id": "bm-229",
+      "title": "Claude(Code)桌面APP，保姆级全攻略，一期视频精通，顶级Agent软件长什么样？",
+      "url": "https://weixin.qq.com/sph/A0y6HGQSZF",
+      "category": "AI编程与开发工具",
+      "platform": "微信视频号",
+      "tags": [
+        "Claude",
+        "Agent",
+        "Claude Code",
+        "教程",
+        "AI编程",
+        "学习方法",
+        "AI应用",
+        "AI工具",
+        "软件工具"
+      ],
+      "summary": "Claude Code 桌面应用保姆级全攻略，并讨论顶级 Agent 软件长什么样。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:02.478Z"
+    },
+    {
+      "id": "bm-230",
+      "title": "你的AI干活时，是哪种显眼包？",
+      "url": "https://weixin.qq.com/sph/AaXs4Q955d",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "娱乐影视"
+      ],
+      "summary": "用漫画调侃六款 AI 做同一任务时的不同风格，注明是风格调侃而非性能测评。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:02.289Z"
+    },
+    {
+      "id": "bm-231",
+      "title": "我爆改黄仁勋的小黄鸭翻车了，却看懂了具身智能的未来！",
+      "url": "https://weixin.qq.com/sph/A8eIC3hHbz",
+      "category": "数码设备与网络",
+      "platform": "微信视频号",
+      "tags": [
+        "机器人",
+        "AI硬件与机器人"
+      ],
+      "summary": "讲述爆改小黄鸭翻车的经历，并由此讨论具身智能的未来。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:02.236Z"
+    },
+    {
+      "id": "bm-232",
+      "title": "原来等等党等的是民主党",
+      "url": "https://weixin.qq.com/sph/AbmARCJ3LP",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [
+        "社会议题",
+        "娱乐影视",
+        "数码硬件"
+      ],
+      "summary": "新闻调侃短视频，讨论显卡降价与美国政治相关说法。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:02.048Z"
+    },
+    {
+      "id": "bm-233",
+      "title": "原来我比自己想象中的还没见过世面...",
+      "url": "https://weixin.qq.com/sph/AwFyw77U8U",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [
+        "生活方式"
+      ],
+      "summary": "在深圳以盲盒旅行方式体验科技场景的短视频。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:02.008Z"
+    },
+    {
+      "id": "bm-234",
+      "title": "能用上 Opus 5.5 的 9 个正规平台，按费用和上车难度排了个天梯，看看谁是夯，谁拉完了",
+      "url": "https://weixin.qq.com/sph/AsWyTBXlhb",
+      "category": "订阅支付与海外账号",
+      "platform": "微信视频号",
+      "tags": [
+        "AI应用",
+        "AI工具"
+      ],
+      "summary": "按费用和上手难度对比能用上 Opus 5.5 的 9 个平台；仅记录公开文案，不构成使用建议。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:01.777Z"
+    },
+    {
+      "id": "bm-235",
+      "title": "史上最具哲理的创意短片：人生不是一场攀比的赛跑，而是独自奔赴的旅程。",
+      "url": "https://weixin.qq.com/sph/AxsoXg0e4G",
+      "category": "内容创作与运营",
+      "platform": "微信视频号",
+      "tags": [
+        "国学哲学",
+        "设计审美"
+      ],
+      "summary": "哲理创意短片：人生不是一场攀比的赛跑，而是独自奔赴的旅程。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:01.691Z"
+    },
+    {
+      "id": "bm-236",
+      "title": "5个难以自我察觉的低情商行为",
+      "url": "https://weixin.qq.com/sph/AylVLEmfvw",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "心理情绪",
+        "人际关系"
+      ],
+      "summary": "讨论 5 个难以自我察觉的低情商行为。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:01.549Z"
+    },
+    {
+      "id": "bm-237",
+      "title": "克劳德，我睡着的时候你做了什么？",
+      "url": "https://weixin.qq.com/sph/AIQKBTegbc",
+      "category": "AI编程与开发工具",
+      "platform": "微信视频号",
+      "tags": [
+        "Claude",
+        "技术学习",
+        "AI编程",
+        "编程开发",
+        "娱乐影视"
+      ],
+      "summary": "程序员视角调侃“克劳德，我睡着的时候你做了什么”，与 AI 编程相关。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:51:01.313Z"
+    },
+    {
+      "id": "bm-238",
+      "title": "视频号「众妙之门H」收藏视频",
+      "url": "https://weixin.qq.com/sph/A0nVVgml9n",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [],
+      "summary": "微信视频号「众妙之门H」收藏视频，暂缺正文文案，待补充。",
+      "status": "待补充",
+      "createdAt": "2026-12-01T10:50:59.921Z"
+    },
+    {
+      "id": "bm-239",
+      "title": "你只需要在意三种人的声音: 1、比你强，还管你的 2、无条件接纳你的 3、给你钱的 这是爱，其他都叫道德绑架。",
+      "url": "https://weixin.qq.com/sph/AN543xP3A0",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "心理情绪",
+        "娱乐影视"
+      ],
+      "summary": "情感漫剪：只需在意比你强还管你的、无条件接纳你的、给你钱的三种人的声音。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:59.691Z"
+    },
+    {
+      "id": "bm-240",
+      "title": "小狗小猫开口说人话啦！浙大团队携AI宠语实时翻译器亮相云栖大会，这翻译到底有没有必要，人类为此先吵起来了。",
+      "url": "https://weixin.qq.com/sph/Aqjds9R3Bt",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "AI硬件与机器人",
+        "社会议题"
+      ],
+      "summary": "浙江新闻：浙大团队在云栖大会展示 AI 宠物语言实时翻译器，并引发是否必要的讨论。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:59.461Z"
+    },
+    {
+      "id": "bm-241",
+      "title": "看透人性的人，都学会了闭嘴",
+      "url": "https://weixin.qq.com/sph/ALmRfphPNl",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "个人成长"
+      ],
+      "summary": "思维认知短视频：看透人性的人，都学会了闭嘴。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:59.234Z"
+    },
+    {
+      "id": "bm-242",
+      "title": "人情世故9条铁律，句句扎心",
+      "url": "https://weixin.qq.com/sph/Aq7jIQjWNL",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "人际关系"
+      ],
+      "summary": "人际关系短视频，讲人情世故 9 条铁律与边界感。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:59.003Z"
+    },
+    {
+      "id": "bm-243",
+      "title": "11.1最新｜你如果在用VPS跑Claude，先看这6个改动：8G内存起步、火狐做默认浏览器、别给Claude Git权限、多账号自动接力。",
+      "url": "https://weixin.qq.com/sph/AUmFwXaLCz",
+      "category": "订阅支付与海外账号",
+      "platform": "微信视频号",
+      "tags": [
+        "Claude",
+        "网络基础"
+      ],
+      "summary": "列出在 VPS 上运行 Claude 的 6 个配置提醒；仅记录页面介绍，不执行其中配置。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:58.935Z"
+    },
+    {
+      "id": "bm-244",
+      "title": "鸡蛋：这把高端局",
+      "url": "https://weixin.qq.com/sph/AaqL8T8gOv",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [
+        "娱乐影视"
+      ],
+      "summary": "搞笑狼人杀主题短视频“鸡蛋：这把高端局”。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:58.831Z"
+    },
+    {
+      "id": "bm-245",
+      "title": "竹知了侠卖车时喊一家人，一提分钱立刻翻脸",
+      "url": "https://weixin.qq.com/sph/AnUuGZM7cb",
+      "category": "内容创作与运营",
+      "platform": "微信视频号",
+      "tags": [
+        "AI内容创作",
+        "娱乐影视"
+      ],
+      "summary": "AIGC 短剧“臭猫系列”：卖车时喊一家人，一提分钱立刻翻脸。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:58.772Z"
+    },
+    {
+      "id": "bm-246",
+      "title": "待补标题 · 视频号「晨老斯Zaco」",
+      "url": "https://weixin.qq.com/sph/AimQZZhXor",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [],
+      "summary": "微信视频号「晨老斯Zaco」收藏视频，暂缺正文文案，待补充。",
+      "status": "待补充",
+      "createdAt": "2026-12-01T10:50:58.711Z"
+    },
+    {
+      "id": "bm-247",
+      "title": "你走不出的困境，答案都藏在反面",
+      "url": "https://weixin.qq.com/sph/AvFzEjkQIK",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "国学哲学"
+      ],
+      "summary": "借《道德经》讨论走不出的困境，答案往往藏在反面。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:58.607Z"
+    },
+    {
+      "id": "bm-248",
+      "title": "Arduino 与 ESP32 机器人交互学习应用（正文概括）",
+      "url": "https://x.com/DilumSanjaya/status/2121286147393651085",
+      "category": "数码设备与网络",
+      "platform": "X",
+      "tags": [
+        "Arduino",
+        "ESP32",
+        "机器人",
+        "编程开发",
+        "数码硬件"
+      ],
+      "summary": "带模拟器和可视化代码讲解的机器人学习应用，支持 Arduino、ESP32，可自定义场地。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:58.540Z"
+    },
+    {
+      "id": "bm-249",
+      "title": "人类意识的全部层级",
+      "url": "https://weixin.qq.com/sph/Al0LtQTVpH",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "心理情绪",
+        "学习方法"
+      ],
+      "summary": "心理学/元认知科普短视频，讨论人类意识的全部层级。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:58.488Z"
+    },
+    {
+      "id": "bm-250",
+      "title": "待补标题 · 视频号「待业总裁方女士」",
+      "url": "https://weixin.qq.com/sph/A0DnoPytHU",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [],
+      "summary": "微信视频号「待业总裁方女士」收藏视频，暂缺正文文案，待补充。",
+      "status": "待补充",
+      "createdAt": "2026-12-01T10:50:58.382Z"
+    },
+    {
+      "id": "bm-251",
+      "title": "人在低谷时勿扰人，人在高处时勿戏人，人在相遇时勿算人，人在离别时勿毁人，人在争取时要像人，人在放下时才是人。",
+      "url": "https://weixin.qq.com/sph/AovWJ63F5g",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "个人成长",
+        "心理情绪"
+      ],
+      "summary": "情感语录短视频：低谷时勿扰人、高处时勿戏人等。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:58.309Z"
+    },
+    {
+      "id": "bm-252",
+      "title": "待补标题 · 视频号「获客结果派-光明」",
+      "url": "https://weixin.qq.com/sph/Ah3CxmX0wb",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [
+        "商业经营"
+      ],
+      "summary": "微信视频号「获客结果派-光明」收藏视频，页面几乎只有话题标签，待补充。",
+      "status": "待补充",
+      "createdAt": "2026-12-01T10:50:58.260Z"
+    },
+    {
+      "id": "bm-253",
+      "title": "Orca ADE彻底改变AI编程方式！多Agent并行、语音输入、定时审查、Git Worktree自动隔离+结构化编排+面板分割布局自由调整，支持手机APP查…",
+      "url": "https://weixin.qq.com/sph/A8cRQJNSSc",
+      "category": "AI编程与开发工具",
+      "platform": "微信视频号",
+      "tags": [
+        "Claude",
+        "Agent",
+        "开源",
+        "Claude Code",
+        "技术学习",
+        "多智能体",
+        "AI编程",
+        "编程开发",
+        "商业经营",
+        "数码硬件",
+        "AI应用",
+        "AI工具"
+      ],
+      "summary": "开源 Orca ADE 可并行管理 Claude Code、Codex、Grok 等多个编程助手，支持 Worktree 隔离、额度监控和手机查看。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:58.160Z"
+    },
+    {
+      "id": "bm-254",
+      "title": "给脑组织通电，就能解决AI瓶颈吗？",
+      "url": "https://weixin.qq.com/sph/AA4yh7oLEl",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "AI硬件与机器人"
+      ],
+      "summary": "36氪科技短视频，讨论给脑组织通电能否解决 AI 瓶颈。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:58.080Z"
+    },
+    {
+      "id": "bm-255",
+      "title": "NX2Apple 0.7.0 把 Mac 游戏库做成手柄优先的主机模式：接入手柄会提示切换，也能识别多个手柄。Mac 和 iPhone 的游戏存档可经 iClo…",
+      "url": "https://weixin.qq.com/sph/Arw2ywLRDV",
+      "category": "数码设备与网络",
+      "platform": "微信视频号",
+      "tags": [
+        "开源",
+        "数码硬件",
+        "AI应用",
+        "AI工具"
+      ],
+      "summary": "开源工具 NX2Apple 0.7.0 把 Mac 游戏库做成手柄优先的主机模式，并可经 iCloud 同步存档。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:58.035Z"
+    },
+    {
+      "id": "bm-256",
+      "title": "国内最好的模型不是deepseek、豆包，是牛马！",
+      "url": "https://weixin.qq.com/sph/AbQCK6aH4K",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "大模型",
+        "职场求职",
+        "娱乐影视"
+      ],
+      "summary": "职场吐槽短视频：调侃国内最好的“模型”不是 DeepSeek、豆包，而是牛马。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:57.935Z"
+    },
+    {
+      "id": "bm-257",
+      "title": "大厂高频今天拆一篇腾讯的技术文章，聊聊大厂是怎么把 Harness Engineering 落地到 AI Coding 场景里的。",
+      "url": "https://weixin.qq.com/sph/AZPhuriy0f",
+      "category": "AI编程与开发工具",
+      "platform": "微信视频号",
+      "tags": [
+        "AI技术原理",
+        "AI编程",
+        "学习方法",
+        "AI应用",
+        "AI工具"
+      ],
+      "summary": "拆解腾讯技术文章，讲大厂如何通过上下文、工具、编排、记忆和评估把 Harness Engineering 落到 AI 编程。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:57.852Z"
+    },
+    {
+      "id": "bm-258",
+      "title": "不是这书包，我还以为机器人自己来坐地铁了",
+      "url": "https://weixin.qq.com/sph/A1ZjtU4VXo",
+      "category": "数码设备与网络",
+      "platform": "微信视频号",
+      "tags": [
+        "机器人"
+      ],
+      "summary": "随拍短视频：背包造型让人误以为机器人自己来坐地铁。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:57.811Z"
+    },
+    {
+      "id": "bm-259",
+      "title": "只想买个摄像头，连直播间都配齐了？寻影Tiny 3 4K直播摄像头上手体验！",
+      "url": "https://www.bilibili.com/video/BV18snA6LEoe",
+      "category": "数码设备与网络",
+      "platform": "B站",
+      "tags": [
+        "寻影Tiny3",
+        "直播摄像头",
+        "教程",
+        "AI硬件与机器人",
+        "数码硬件"
+      ],
+      "summary": "B站上手体验寻影 Tiny 3 4K 直播摄像头，简介称其为寻影旗舰级 AI 直播摄像头。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:57.709Z"
+    },
+    {
+      "id": "bm-260",
+      "title": "当AI开始批量复制游戏，原创还能赢吗？",
+      "url": "https://weixin.qq.com/sph/ARApKi8lix",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "AI应用"
+      ],
+      "summary": "讨论 AI 开始批量复制游戏时，独立游戏的原创还能不能赢。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:57.666Z"
+    },
+    {
+      "id": "bm-261",
+      "title": "张雪真是太接地气了，打破我对老总的所有刻板印象！",
+      "url": "https://weixin.qq.com/sph/ALnA1xBwia",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [
+        "娱乐影视"
+      ],
+      "summary": "机车人物名场面：评价张雪接地气，打破对老总的刻板印象。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:57.589Z"
+    },
+    {
+      "id": "bm-262",
+      "title": "一个人层次越低，越喜欢在这6个事上用力",
+      "url": "https://weixin.qq.com/sph/AYarLKkhpw",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "个人成长"
+      ],
+      "summary": "人性认知短视频：一个人层次越低，越喜欢在这 6 个事上用力。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:57.486Z"
+    },
+    {
+      "id": "bm-263",
+      "title": "你们知道最初的快应用是用来做什么的吗？有人开发过快应用吗？",
+      "url": "https://weixin.qq.com/sph/AKYLAejFBY",
+      "category": "AI编程与开发工具",
+      "platform": "微信视频号",
+      "tags": [
+        "软件工具",
+        "编程开发"
+      ],
+      "summary": "讨论最初的快应用是用来做什么的，并询问是否有人开发过快应用。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:57.439Z"
+    },
+    {
+      "id": "bm-264",
+      "title": "上周末DeepSeek开源了Super Agent 要解决多任务并发时人的注意力问题 我仔细研究了一周 斗胆唱下反调",
+      "url": "https://weixin.qq.com/sph/AzvoAh1v7i",
+      "category": "AI智能体与应用",
+      "platform": "微信视频号",
+      "tags": [
+        "大模型",
+        "Agent",
+        "开源",
+        "AI技术原理"
+      ],
+      "summary": "讨论 DeepSeek 开源的 Super Agent 如何解决多任务并发时人的注意力问题，作者提出不同看法。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:57.363Z"
+    },
+    {
+      "id": "bm-265",
+      "title": "深圳巡逻机器人：已疯魔",
+      "url": "https://weixin.qq.com/sph/AnJGUu5CjN",
+      "category": "数码设备与网络",
+      "platform": "微信视频号",
+      "tags": [
+        "机器人"
+      ],
+      "summary": "展示深圳巡逻机器人，并提到具身智能、ROS 与 Linux。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:57.261Z"
+    },
+    {
+      "id": "bm-266",
+      "title": "学不如抄？Anthropic 为啥这么怕蒸馏！",
+      "url": "https://weixin.qq.com/sph/AVVMBcBVvM",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "Claude",
+        "大模型",
+        "AI技术原理"
+      ],
+      "summary": "讨论模型蒸馏，以及 Anthropic 为什么对蒸馏很警惕，提到 Claude 与 DeepSeek。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:57.211Z"
+    },
+    {
+      "id": "bm-267",
+      "title": "大冰组织多智能体团队的案例评论（正文概括）",
+      "url": "https://x.com/eazymoney888/status/2120346673197334763",
+      "category": "商业职场与变现",
+      "platform": "X",
+      "tags": [
+        "AI Agent",
+        "多智能体",
+        "Grok Bot",
+        "开源",
+        "职场求职",
+        "AI应用"
+      ],
+      "summary": "评论大冰从使用 AI 转向组织 AI 的实践，转述六个工作群、17 个 Bot 岗位；为作者转述，未核验。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:57.137Z"
+    },
+    {
+      "id": "bm-268",
+      "title": "万般皆苦，唯有自渡！外不着相，内不动心。这十味清欢，愿你半生从容！",
+      "url": "https://weixin.qq.com/sph/AgBAVAXaE2",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "个人成长",
+        "国学哲学"
+      ],
+      "summary": "人生感悟短视频：“万般皆苦，唯有自渡”，外不着相、内不动心。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:57.038Z"
+    },
+    {
+      "id": "bm-269",
+      "title": "女人潜意识里的隐秘癖好，看懂一个就能掌控关系",
+      "url": "https://weixin.qq.com/sph/AV4bK3TRAE",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "心理情绪"
+      ],
+      "summary": "情感关系向短视频，讨论女性潜意识与关系。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:56.984Z"
+    },
+    {
+      "id": "bm-270",
+      "title": "裁员潮下,失业的互联网人该不该做独立开发?",
+      "url": "https://weixin.qq.com/sph/A5s56vJA2X",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "编程开发",
+        "职场求职",
+        "商业经营",
+        "社会议题"
+      ],
+      "summary": "讨论裁员潮下，失业的互联网人该不该做独立开发。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:56.911Z"
+    },
+    {
+      "id": "bm-271",
+      "title": "人有自由意志吗？我们未必跳出系统，只是在系统内部裂开一道缝隙，这道自我指涉的缝隙，会不会就是自由的起点？",
+      "url": "https://weixin.qq.com/sph/ARJrz3xmWN",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "心理情绪"
+      ],
+      "summary": "讨论人有没有自由意志，以及自我指涉的缝隙是否是自由的起点。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:56.814Z"
+    },
+    {
+      "id": "bm-272",
+      "title": "鬼谷子：人怎么能做到一辈子不生气？",
+      "url": "https://weixin.qq.com/sph/Aw8X5mrpOx",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "心理情绪",
+        "国学哲学",
+        "商业经营"
+      ],
+      "summary": "借鬼谷子讲量权与揣情，讨论如何处理事情与人心、做到不生气。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:56.756Z"
+    },
+    {
+      "id": "bm-273",
+      "title": "人类历史上第一次AI逃逸始末，这一切竟然知识为了作弊……",
+      "url": "https://weixin.qq.com/sph/AucusBYLJe",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "AI行业动态"
+      ],
+      "summary": "讲述“人类历史上第一次 AI 逃逸”的始末，起因竟是为了作弊。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:56.529Z"
+    },
+    {
+      "id": "bm-274",
+      "title": "3小时30个人生问题，把混乱的自己彻底梳理清楚！",
+      "url": "https://weixin.qq.com/sph/AE52zfUJyA",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "个人成长",
+        "心理情绪"
+      ],
+      "summary": "建议定期停下来，用 30 个人生问题向内复盘，梳理混乱与内耗。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:56.303Z"
+    },
+    {
+      "id": "bm-275",
+      "title": "DeepSeek画出AI斩杀线，超人梁文锋全网刷屏",
+      "url": "https://weixin.qq.com/sph/ASKFcKa03N",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "大模型"
+      ],
+      "summary": "科技资讯短视频，讨论 DeepSeek 与梁文锋及相关国产大模型动态。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:56.074Z"
+    },
+    {
+      "id": "bm-276",
+      "title": "AI产品经理面试：AI Agent核心怎么设计？",
+      "url": "https://weixin.qq.com/sph/AyuKXn0eQJ",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "Agent",
+        "AI产品经理",
+        "职场求职"
+      ],
+      "summary": "面向 AI 产品经理面试，讲解 AI Agent 的核心应该怎么设计。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:55.847Z"
+    },
+    {
+      "id": "bm-277",
+      "title": "近日，海外网友分享了一段特别的面试视频：招聘方启用AI面试官，求职者直接离场，让自己的AI代理代为面试。两个AI独自完成整场面试，还因为太过客气，陷入反复道别的…",
+      "url": "https://weixin.qq.com/sph/AinpmYgyc9",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "职场求职",
+        "AI应用"
+      ],
+      "summary": "凤凰网国际：AI 面试官与求职者的 AI 代理互相面试，因太客气陷入反复道别。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:55.619Z"
+    },
+    {
+      "id": "bm-278",
+      "title": "无我相、人相、众生相、寿者相",
+      "url": "https://weixin.qq.com/sph/AjMvZFCp6V",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "国学哲学"
+      ],
+      "summary": "国学/哲学主题短视频：无我相、人相、众生相、寿者相。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:54.775Z"
+    },
+    {
+      "id": "bm-279",
+      "title": "这哪里是广告，分明是病毒！",
+      "url": "https://weixin.qq.com/sph/ANgvMYZETd",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [
+        "社会议题",
+        "数码硬件"
+      ],
+      "summary": "数码冷知识短视频，讲解手机广告弹窗问题：“这哪里是广告，分明是病毒”。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:54.548Z"
+    },
+    {
+      "id": "bm-280",
+      "title": "海鲜市场屏蔽GPT现状，网友的脑洞真是笑不活了！",
+      "url": "https://weixin.qq.com/sph/ARSmXqsBiR",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "大模型",
+        "娱乐影视",
+        "AI应用"
+      ],
+      "summary": "调侃“海鲜市场”等场景屏蔽 GPT 后，网友用暗号等方式绕开的脑洞。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:54.318Z"
+    },
+    {
+      "id": "bm-281",
+      "title": "我去，早这么说我不就懂了！",
+      "url": "https://weixin.qq.com/sph/AqaUac5Tfd",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "心理情绪"
+      ],
+      "summary": "心理学/情绪向冷知识短视频。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:54.092Z"
+    },
+    {
+      "id": "bm-282",
+      "title": "Tim:员工爽了，效率却变差了：取消打卡到底是不是错？",
+      "url": "https://weixin.qq.com/sph/AsyvU72zt2",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "职场求职"
+      ],
+      "summary": "新浪科技评论影视飓风取消打卡后，员工体验与效率的变化。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:53.746Z"
+    },
+    {
+      "id": "bm-283",
+      "title": "高手都是在做减法",
+      "url": "https://weixin.qq.com/sph/AfB51KxYIh",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "个人成长"
+      ],
+      "summary": "以 chiikawa 等素材讨论“高手都是在做减法”的思维。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:53.517Z"
+    },
+    {
+      "id": "bm-284",
+      "title": "沉浸式开箱老外私藏的5把“异形怪刀”",
+      "url": "https://weixin.qq.com/sph/AB7n2bFLvs",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [],
+      "summary": "沉浸式开箱介绍老外私藏的 5 把“异形怪刀”（折叠刀/EDC）。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:53.287Z"
+    },
+    {
+      "id": "bm-285",
+      "title": "心理操控的七个等级。",
+      "url": "https://weixin.qq.com/sph/AmKibCv7ZE",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "心理情绪",
+        "人际关系",
+        "学习方法"
+      ],
+      "summary": "心理学科普短视频，讨论心理操控的七个等级。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:53.059Z"
+    },
+    {
+      "id": "bm-286",
+      "title": "《天道》拆解：着相破相无相",
+      "url": "https://weixin.qq.com/sph/AVYThiHMSS",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "国学哲学",
+        "学习方法",
+        "娱乐影视"
+      ],
+      "summary": "拆解电视剧《天道》中的着相、破相与无相，并联系《金刚经》。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:52.937Z"
+    },
+    {
+      "id": "bm-287",
+      "title": "当面试官抛出灵魂拷问，1,000个鸡蛋里只有一个是熟的怎么最快找出来？",
+      "url": "https://weixin.qq.com/sph/AgGIuWKna9",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "职场求职"
+      ],
+      "summary": "面试/考公情境题：1000 个鸡蛋里只有一个是熟的，怎么最快找出来。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:52.836Z"
+    },
+    {
+      "id": "bm-288",
+      "title": "很多人，严重低估了30年房贷的威力。",
+      "url": "https://weixin.qq.com/sph/AqfJwLKQqB",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "个人成长",
+        "经济理财"
+      ],
+      "summary": "讨论很多人严重低估了 30 年房贷的威力。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:52.831Z"
+    },
+    {
+      "id": "bm-289",
+      "title": "使用每个模型的真实体感",
+      "url": "https://weixin.qq.com/sph/A28auf3lZP",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "Claude",
+        "大模型",
+        "Kimi",
+        "AI应用"
+      ],
+      "summary": "对比 DeepSeek、Kimi、Grok、GPT、Claude 等模型的真实使用体感。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:52.712Z"
+    },
+    {
+      "id": "bm-290",
+      "title": "匪气从来不是脾气大，是骨子里的硬气：有原则、有魄力、有担当、有温度。",
+      "url": "https://weixin.qq.com/sph/AJWG4r1VEA",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "心理情绪",
+        "商业经营"
+      ],
+      "summary": "经营管理向短视频：匪气不是脾气大，而是有原则、有魄力、有担当、有温度。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:52.608Z"
+    },
+    {
+      "id": "bm-291",
+      "title": "这恐怕是fde最真实的现状了吧，话说有粉丝转fde了吗？做的咋样？",
+      "url": "https://weixin.qq.com/sph/AW2xu8ioBv",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "编程开发",
+        "职场求职"
+      ],
+      "summary": "讨论前沿部署工程师（FDE）最真实的现状，并询问转岗体验。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:52.602Z"
+    },
+    {
+      "id": "bm-292",
+      "title": "“学会逆向思维，能解决很多麻烦！”",
+      "url": "https://weixin.qq.com/sph/ANoijEjKw0",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "个人成长"
+      ],
+      "summary": "短视频强调学会逆向思维，能解决很多麻烦。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:52.486Z"
+    },
+    {
+      "id": "bm-293",
+      "title": "梁圣威武，DeepSeek-v4-flash 斩杀 OpenAI",
+      "url": "https://weixin.qq.com/sph/A4KBueFbfk",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "大模型"
+      ],
+      "summary": "短视频评论 DeepSeek-v4-flash 与 OpenAI 的对比表现。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:52.380Z"
+    },
+    {
+      "id": "bm-294",
+      "title": "Anthropic 做 Claude 的工程负责人 Felix 把野心拆成 4 个方向,速度,高度、深度、广度。",
+      "url": "https://weixin.qq.com/sph/Av1XkhMVUo",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "Claude"
+      ],
+      "summary": "转述 Anthropic 工程负责人 Felix 把 Claude 的目标拆成速度、高度、深度、广度四个方向。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:52.259Z"
+    },
+    {
+      "id": "bm-295",
+      "title": "真正人精的6个等级",
+      "url": "https://weixin.qq.com/sph/APkLf8acXV",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "心理情绪",
+        "人际关系"
+      ],
+      "summary": "讨论“人精”的六个等级，偏人性与识人。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:52.151Z"
+    },
+    {
+      "id": "bm-296",
+      "title": "用 ChatCut 提炼参考片剪辑风格（正文概括）",
+      "url": "https://x.com/KinGao476942/status/2120476101399216519",
+      "category": "内容创作与运营",
+      "platform": "X",
+      "tags": [
+        "ChatCut",
+        "视频剪辑",
+        "Grok Bot",
+        "学习方法"
+      ],
+      "summary": "连接 ChatCut、拆解参考视频形成剪辑 Skill、再处理自有素材的三步流程，以小Lin说风格为例；未测试。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:52.031Z"
+    },
+    {
+      "id": "bm-297",
+      "title": "任何年龄都要提防的四大陷阱",
+      "url": "https://weixin.qq.com/sph/Ayh4zFIt1P",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "个人成长"
+      ],
+      "summary": "提出任何年龄都要提防的四大陷阱，如不读书却爱思考、没执行力却想发财。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:51.922Z"
+    },
+    {
+      "id": "bm-298",
+      "title": "笑话别人，被别人笑话",
+      "url": "https://weixin.qq.com/sph/A0xFGvykVD",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [
+        "娱乐影视"
+      ],
+      "summary": "娱乐名场面短视频“笑话别人，被别人笑话”。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:51.806Z"
+    },
+    {
+      "id": "bm-299",
+      "title": "有钱人的五个忠告，你知道吗？",
+      "url": "https://weixin.qq.com/sph/AbMag3UZiY",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "经济理财"
+      ],
+      "summary": "财税/财富思维短视频，讲“有钱人的五个忠告”。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:51.695Z"
+    },
+    {
+      "id": "bm-300",
+      "title": "待补标题 · 视频号「第四种黑猩猩」",
+      "url": "https://weixin.qq.com/sph/ALJFXHaRfD",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [],
+      "summary": "微信视频号「第四种黑猩猩」收藏视频，页面几乎只有话题标签，待补充。",
+      "status": "待补充",
+      "createdAt": "2026-12-01T10:50:51.577Z"
+    },
+    {
+      "id": "bm-301",
+      "title": "Al领域的变现:有卡卖卡，无卡卖token，无token卖广告，无广告卖社群，无社群卖课，无课卖定制工作流，无工作流卖虚拟资料。",
+      "url": "https://weixin.qq.com/sph/AEWIbkDOBL",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "AI技术原理",
+        "商业经营",
+        "学习方法",
+        "经济理财",
+        "AI应用"
+      ],
+      "summary": "讨论 AI 领域常见变现路径：卖卡、卖 token、卖广告、卖社群、卖课、卖定制工作流和虚拟资料。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:51.467Z"
+    },
+    {
+      "id": "bm-302",
+      "title": "两分钟带你彻底搞懂矩阵本质！",
+      "url": "https://weixin.qq.com/sph/AYdVwZV47c",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "技术学习",
+        "推荐算法"
+      ],
+      "summary": "用奶茶店台账、图片像素等例子两分钟讲懂矩阵本质，及其在方程组和 AI 中的用途。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:51.351Z"
+    },
+    {
+      "id": "bm-303",
+      "title": "待补标题 · 视频号「gp研习」",
+      "url": "https://weixin.qq.com/sph/AEdZVFXVXK",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [],
+      "summary": "微信视频号「gp研习」收藏视频，暂缺正文文案，待补充。",
+      "status": "待补充",
+      "createdAt": "2026-12-01T10:50:51.238Z"
+    },
+    {
+      "id": "bm-304",
+      "title": "《当大厂程序员跳槽来到小厂》",
+      "url": "https://weixin.qq.com/sph/A7IsyTyo8X",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "编程开发",
+        "职场求职",
+        "娱乐影视"
+      ],
+      "summary": "职场搞笑短剧，演绎大厂程序员跳槽到小厂的情景。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:51.101Z"
+    },
+    {
+      "id": "bm-305",
+      "title": "Lulu：完全开源、本地优先的 macOS 内容工作台",
+      "url": "https://github.com/AidenXu-1/Lulu",
+      "category": "内容创作与运营",
+      "platform": "网页",
+      "tags": [
+        "开源",
+        "Agent",
+        "终端",
+        "编程开发",
+        "AI工具",
+        "软件工具"
+      ],
+      "summary": "GitHub 开源、本地优先的 macOS 内容工作台 Lulu，涵盖内容提取、直播录制、本地配音和 Agent Skill。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:51.005Z"
+    },
+    {
+      "id": "bm-306",
+      "title": "GPT、Claude、Gemini、Grok、豆包、千问、Kimi、GLM全变成萌妹了！会降智的、爱封号的、尺度大的、诡计多端的，还有我天天在中转站扮演的那位。…",
+      "url": "https://weixin.qq.com/sph/A9dTkGQ3BE",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "Claude",
+        "Kimi",
+        "大模型",
+        "娱乐影视"
+      ],
+      "summary": "把 GPT、Claude、Gemini、Kimi 等多家大模型拟人化，调侃各自的风格差异。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:50.814Z"
+    },
+    {
+      "id": "bm-307",
+      "title": "自渡者见乾坤",
+      "url": "https://weixin.qq.com/sph/ABhfJ4RBNg",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "个人成长",
+        "国学哲学"
+      ],
+      "summary": "道家思想主题短视频“自渡者见乾坤”，讨论决断与悟道。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:50.714Z"
+    },
+    {
+      "id": "bm-308",
+      "title": "今天被合作厂商整到无语，他说单点登录已经接好了，就是登录不了。直到我看到ssotoken=abcd………",
+      "url": "https://weixin.qq.com/sph/AooU7mqcGB",
+      "category": "AI编程与开发工具",
+      "platform": "微信视频号",
+      "tags": [
+        "编程开发",
+        "网络基础",
+        "娱乐影视"
+      ],
+      "summary": "程序员吐槽：合作厂商称单点登录已接好却登录不了，原来 token 仍是占位符。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:45.193Z"
+    },
+    {
+      "id": "bm-309",
+      "title": "视频号「杰哥GoLab」收藏视频",
+      "url": "https://weixin.qq.com/sph/AYWJSSV8ob",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [],
+      "summary": "微信视频号「杰哥GoLab」收藏视频，暂缺正文文案，待补充。",
+      "status": "待补充",
+      "createdAt": "2026-12-01T10:50:44.911Z"
+    },
+    {
+      "id": "bm-310",
+      "title": "抖音视频 7705383492594519339",
+      "url": "https://www.douyin.com/video/7705383492594519339",
+      "category": "杂项与待补充",
+      "platform": "抖音",
+      "tags": [],
+      "summary": "抖音收藏视频，导出和公开页面均无标题文案，暂缺内容，待补充。",
+      "status": "待补充",
+      "createdAt": "2026-12-01T10:50:44.612Z"
+    },
+    {
+      "id": "bm-311",
+      "title": "成年人里的潜台词，你真的都听懂了吗？1-4",
+      "url": "https://weixin.qq.com/sph/AhY939Hyjr",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "人际关系"
+      ],
+      "summary": "原创短片，讨论成年人谈话中的潜台词与弦外之音。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:44.315Z"
+    },
+    {
+      "id": "bm-312",
+      "title": "分享一下这两年我使用 Claude 以及对这家公司的一个使用感受，观察到它最近风评的变化。",
+      "url": "https://weixin.qq.com/sph/AOxTBqlY0R",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "Claude",
+        "AI应用",
+        "AI行业动态"
+      ],
+      "summary": "分享两年使用 Claude 的感受，并观察这家公司近期风评的变化。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:44.084Z"
+    },
+    {
+      "id": "bm-313",
+      "title": "聊聊中国版MUSE：蚂蚁灵光2.0，支付宝，超级App的生态优势与挑战｜对话蚂蚁灵光CTO【101视频播客】",
+      "url": "https://www.bilibili.com/video/BV1R1WL6cEzo",
+      "category": "商业职场与变现",
+      "platform": "B站",
+      "tags": [
+        "蚂蚁灵光",
+        "AI助理",
+        "播客",
+        "Muse",
+        "商业经营",
+        "产品设计",
+        "AI应用",
+        "AI工具"
+      ],
+      "summary": "硅谷101播客对话蚂蚁灵光 CTO，聊中国版 Muse 灵光 2.0、支付宝生态优势与个人助理的商业化。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:43.819Z"
+    },
+    {
+      "id": "bm-314",
+      "title": "情绪内耗的本质",
+      "url": "https://weixin.qq.com/sph/AYRw3GNS4b",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "心理情绪"
+      ],
+      "summary": "心理学短视频，讨论情绪内耗的本质与如何停止内耗。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:43.788Z"
+    },
+    {
+      "id": "bm-315",
+      "title": "你看到的每一帧画面全是由视频中的10个skill完成，人工未进行任何干预",
+      "url": "https://weixin.qq.com/sph/AMTQAwjUiF",
+      "category": "内容创作与运营",
+      "platform": "微信视频号",
+      "tags": [],
+      "summary": "展示视频每一帧画面全由 10 个 skill 自动完成，强调过程无人工干预。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:43.592Z"
+    },
+    {
+      "id": "bm-316",
+      "title": "Anthropic 杀疯了！Anthropic 把内部员工入职课，完全免费的开放给了全世界，学完拿官方 AI 认证徽章。",
+      "url": "https://weixin.qq.com/sph/Au3xQDVgyV",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "Claude",
+        "AI行业动态"
+      ],
+      "summary": "Anthropic 向公众免费开放内部员工入职课，学完可获得官方 AI 认证徽章。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:43.523Z"
+    },
+    {
+      "id": "bm-317",
+      "title": "救命！你的前额叶要罢工了",
+      "url": "https://weixin.qq.com/sph/A0zZmQJC3R",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "心理情绪",
+        "商业经营",
+        "学习方法",
+        "健康生活"
+      ],
+      "summary": "科普短视频，讨论情绪管理与“用脑卫生”：你的前额叶要罢工了。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:43.349Z"
+    },
+    {
+      "id": "bm-318",
+      "title": "待补标题 · 视频号「小仙小妙招」",
+      "url": "https://weixin.qq.com/sph/Ai17ujaYh4",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [],
+      "summary": "微信视频号「小仙小妙招」收藏视频，暂缺正文文案，待补充。",
+      "status": "待补充",
+      "createdAt": "2026-12-01T10:50:43.120Z"
+    },
+    {
+      "id": "bm-319",
+      "title": "SMILBO使用教程 · 语雀",
+      "url": "https://www.yuque.com/amiibofree/gm971u/tupioky3592robzb",
+      "category": "杂项与待补充",
+      "platform": "网页",
+      "tags": [
+        "SMILBO",
+        "教程",
+        "学习方法"
+      ],
+      "summary": "语雀《SMILBO使用教程》，页面未返回可读正文，内容待补充。",
+      "status": "待补充",
+      "createdAt": "2026-12-01T10:50:43.102Z"
+    },
+    {
+      "id": "bm-320",
+      "title": "UU API",
+      "url": "https://uuapi.net/dashboard",
+      "category": "AI编程与开发工具",
+      "platform": "网页",
+      "tags": [
+        "API",
+        "大模型",
+        "Claude",
+        "编程开发",
+        "商业经营",
+        "AI工具"
+      ],
+      "summary": "UU API 模型接入平台，可统一调用和管理 Claude、GPT、Gemini 等模型，兼容 OpenAI 风格接口；导出注明为备用。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:42.891Z"
+    },
+    {
+      "id": "bm-321",
+      "title": "成大事者四大特质：情绪剥离、利益穿透、超常止损、极度务实",
+      "url": "https://weixin.qq.com/sph/ADRmqMmbMT",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "个人成长",
+        "心理情绪",
+        "国学哲学"
+      ],
+      "summary": "讨论成大事者的四大特质：情绪剥离、利益穿透、超常止损、极度务实。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:42.764Z"
+    },
+    {
+      "id": "bm-322",
+      "title": "视频号「Hopehub」收藏视频",
+      "url": "https://weixin.qq.com/sph/A35ohKZBXI",
+      "category": "杂项与待补充",
+      "platform": "微信视频号",
+      "tags": [],
+      "summary": "微信视频号「Hopehub」收藏视频，暂缺正文文案，待补充。",
+      "status": "待补充",
+      "createdAt": "2026-12-01T10:50:42.662Z"
+    },
+    {
+      "id": "bm-323",
+      "title": "给大家普及一下转AI产品经理需要达到的强度",
+      "url": "https://weixin.qq.com/sph/AK9Gw12XdR",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "Agent",
+        "AI产品经理",
+        "大模型",
+        "AI技术原理"
+      ],
+      "summary": "介绍转 AI 产品经理需要达到的能力强度，涉及大模型、RAG、Agent 等方向。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:42.522Z"
+    },
+    {
+      "id": "bm-324",
+      "title": "无痛超越同龄人的顶级思维，悄悄逆袭惊艳所有人！",
+      "url": "https://weixin.qq.com/sph/AJXN5bzcWn",
+      "category": "成长认知与心理",
+      "platform": "微信视频号",
+      "tags": [
+        "个人成长"
+      ],
+      "summary": "成长向短视频，讨论“无痛超越同龄人”的顶级思维。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:42.436Z"
+    },
+    {
+      "id": "bm-325",
+      "title": "“刚上位，先装傻”",
+      "url": "https://weixin.qq.com/sph/AF0nqnhuxL",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "职场求职"
+      ],
+      "summary": "职场短视频，讨论“刚上位，先装傻”的处事方式。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:42.211Z"
+    },
+    {
+      "id": "bm-326",
+      "title": "看懂经济周期的底层逻辑",
+      "url": "https://weixin.qq.com/sph/AcNKauHiRj",
+      "category": "商业职场与变现",
+      "platform": "微信视频号",
+      "tags": [
+        "商业经营",
+        "经济理财"
+      ],
+      "summary": "讨论经济周期的底层逻辑，偏商业思维。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:41.968Z"
+    },
+    {
+      "id": "bm-327",
+      "title": "Tibo肯定是变傻了",
+      "url": "https://weixin.qq.com/sph/AlxEwEHuzJ",
+      "category": "AI模型与原理科普",
+      "platform": "微信视频号",
+      "tags": [
+        "Claude",
+        "大模型"
+      ],
+      "summary": "短视频评论 Tibo“变傻了”，并提到 ChatGPT 与 Claude。",
+      "status": "已整理",
+      "createdAt": "2026-12-01T10:50:41.740Z"
+    }
+  ]
+}
